@@ -1,0 +1,47 @@
+cnae_classe,descricao,camada,recorte,grupo,segmento_firjan_correspondente,grau_certeza,justificativa
+90019,"Artes cênicas, espetáculos e atividades complementares",1,R1_nucleo,Performance e celebração,Artes Cênicas,alta,"Produção e execução de espetáculos (teatro, dança, música ao vivo, circo): criação simbólica direta."
+90027,Criação artística,1,R1_nucleo,Artes visuais e artesanato,Patrimônio & Artes,alta,"Criação artística (artes plásticas, escrita, composição por conta própria)."
+90035,"Gestão de espaços para artes cênicas, espetáculos e outras atividades artísticas",1,R1_nucleo,Performance e celebração,Artes Cênicas,média,Gestão de espaços para artes cênicas e espetáculos; incluída no núcleo por ser indissociável da produção cênica (THROSBY2008; DCMS2016).
+91015,Atividades de bibliotecas e arquivos,1,R1_nucleo,Patrimônio cultural e natural,Patrimônio & Artes,alta,Bibliotecas e arquivos: guarda e difusão de patrimônio documental (UNESCO2009).
+91023,"Atividades de museus e de exploração, restauração artística e conservação de lugares e prédios históricos e atrações similares",1,R1_nucleo,Patrimônio cultural e natural,Patrimônio & Artes,alta,"Museus, restauração artística e conservação de lugares e prédios históricos."
+59111,"Atividades de produção cinematográfica, de vídeos e de programas de televisão",1,R1_nucleo,Audiovisual e mídias interativas,Audiovisual,alta,"Produção cinematográfica, de vídeos e de programas de TV."
+59120,"Atividades de pós-produção cinematográfica, de vídeos e de programas de televisão",1,R1_nucleo,Audiovisual e mídias interativas,Audiovisual,alta,"Pós-produção audiovisual (edição, finalização, efeitos)."
+59201,Atividades de gravação de som e de edição de música,1,R1_nucleo,Audiovisual e mídias interativas,Música,alta,Gravação de som e edição de música.
+60101,Atividades de rádio,1,R1_nucleo,Audiovisual e mídias interativas,Audiovisual,média,Rádio: produção e difusão de conteúdo simbólico (UNESCO2009; DCMS2016).
+60217,Atividades de televisão aberta,1,R1_nucleo,Audiovisual e mídias interativas,Audiovisual,média,Televisão aberta: produção e programação de conteúdo.
+60225,Programadoras e atividades relacionadas à televisão por assinatura,1,R1_nucleo,Audiovisual e mídias interativas,Audiovisual,média,Programadoras e atividades relacionadas à TV por assinatura.
+58115,Edição de livros,1,R1_nucleo,Livros e imprensa,Editorial,alta,Edição de livros.
+58123,Edição de jornais,1,R1_nucleo,Livros e imprensa,Editorial,alta,Edição de jornais.
+58131,Edição de revistas,1,R1_nucleo,Livros e imprensa,Editorial,alta,Edição de revistas.
+58212,Edição integrada à impressão de livros,1,R1_nucleo,Livros e imprensa,Editorial,alta,Edição integrada à impressão de livros.
+58221,Edição integrada à impressão de jornais,1,R1_nucleo,Livros e imprensa,Editorial,alta,Edição integrada à impressão de jornais.
+58239,Edição integrada à impressão de revistas,1,R1_nucleo,Livros e imprensa,Editorial,alta,Edição integrada à impressão de revistas.
+63917,Agências de notícias,1,R1_nucleo,Livros e imprensa,Editorial,média,Agências de notícias: produção jornalística.
+74102,Design e decoração de interiores,1,R1_nucleo,Design e serviços criativos,Design,alta,Design e decoração de interiores.
+74200,Atividades fotográficas e similares,1,R1_nucleo,Artes visuais e artesanato,Audiovisual,alta,Atividades fotográficas e similares.
+71111,Serviços de arquitetura,1,R1_nucleo,Design e serviços criativos,Arquitetura,alta,Serviços de arquitetura.
+73114,Agências de publicidade,1,R1_nucleo,Design e serviços criativos,Publicidade & Marketing,alta,Agências de publicidade: criação de campanhas (DCMS2016).
+73122,"Agenciamento de espaços para publicidade, exceto em veículos de comunicação",2,R2_aplicada,Design e serviços criativos,Publicidade & Marketing,média,Agenciamento de espaços para publicidade (mídia); componente aplicado da publicidade.
+73190,Atividades de publicidade não especificadas anteriormente,2,R2_aplicada,Design e serviços criativos,Publicidade & Marketing,média,"Atividades de publicidade não especificadas (promoção, marketing direto)."
+62015,Desenvolvimento de programas de computador sob encomenda,2,R2_aplicada,Audiovisual e mídias interativas,TIC,média,"Desenvolvimento de software sob encomenda (DCMS2016: IT, software and computer services)."
+62023,Desenvolvimento e licenciamento de programas de computador customizáveis,2,R2_aplicada,Audiovisual e mídias interativas,TIC,média,Desenvolvimento e licenciamento de software customizável.
+62031,Desenvolvimento e licenciamento de programas de computador não customizáveis,2,R2_aplicada,Audiovisual e mídias interativas,TIC,média,"Software não customizável; inclui desenvolvimento de jogos eletrônicos (FIRJAN2025, p. 52)."
+63194,"Portais, provedores de conteúdo e outros serviços de informação na internet",2,R2_aplicada,Audiovisual e mídias interativas,TIC,baixa,"Portais, provedores de conteúdo e outros serviços de informação na internet: produção/curadoria de conteúdo digital."
+32116,Lapidação de gemas e fabricação de artefatos de ourivesaria e joalheria,2,R2_aplicada,Artes visuais e artesanato,Moda,média,Joalheria e ourivesaria: manufatura intensiva em design.
+32124,Fabricação de bijuterias e artefatos semelhantes,2,R2_aplicada,Artes visuais e artesanato,Moda,baixa,Bijuterias: manufatura com componente de design.
+58191,"Edição de cadastros, listas e de outros produtos gráficos",2,R2_aplicada,Livros e imprensa,Editorial,baixa,"Edição de cadastros, listas e outros produtos gráficos."
+58298,"Edição integrada à impressão de cadastros, listas e de outros produtos gráficos",2,R2_aplicada,Livros e imprensa,Editorial,baixa,Edição integrada à impressão de cadastros e listas.
+59138,"Distribuição cinematográfica, de vídeo e de programas de televisão",3,R3_ecossistema,Audiovisual e mídias interativas,Audiovisual,alta,Distribuição cinematográfica e de vídeo.
+59146,Atividades de exibição cinematográfica,3,R3_ecossistema,Audiovisual e mídias interativas,Audiovisual,alta,Exibição cinematográfica.
+18113,"Impressão de jornais, livros, revistas e outras publicações periódicas",3,R3_ecossistema,Livros e imprensa,Editorial,média,"Impressão de jornais, livros e revistas: suporte à cadeia editorial."
+18300,Reprodução de materiais gravados em qualquer suporte,3,R3_ecossistema,Audiovisual e mídias interativas,Música,média,Reprodução de materiais gravados em qualquer suporte.
+32205,Fabricação de instrumentos musicais,3,R3_ecossistema,Performance e celebração,Música,média,Fabricação de instrumentos musicais (UNESCO2009: equipamentos e materiais de apoio).
+47610,"Comércio varejista de livros, jornais, revistas e papelaria",3,R3_ecossistema,Livros e imprensa,Editorial,baixa,"Comércio varejista de livros, jornais, revistas e papelaria."
+47628,"Comércio varejista de discos, cds, dvds e fitas",3,R3_ecossistema,Audiovisual e mídias interativas,Música,média,"Comércio varejista de discos, CDs, DVDs e fitas."
+77225,"Aluguel de fitas de vídeo, dvds e similares",3,R3_ecossistema,Audiovisual e mídias interativas,Audiovisual,média,"Aluguel de fitas de vídeo, DVDs e similares."
+85929,Ensino de arte e cultura,3,R3_ecossistema,Educação cultural (transversal),Expressões Culturais,alta,Ensino de arte e cultura (UNESCO2009: domínio transversal de educação).
+94936,Atividades de organizações associativas ligadas à cultura e à arte,3,R3_ecossistema,Performance e celebração,Expressões Culturais,média,Organizações associativas ligadas à cultura e à arte.
+72100,Pesquisa e desenvolvimento experimental em ciências físicas e naturais,LIT,LIT_comparacao,—,Pesquisa & Desenvolvimento,—,"P&D em ciências físicas e naturais (FIRJAN2025, área Tecnologia)."
+72207,Pesquisa e desenvolvimento experimental em ciências sociais e humanas,LIT,LIT_comparacao,—,Pesquisa & Desenvolvimento,—,P&D em ciências sociais e humanas.
+73203,Pesquisas de mercado e de opinião pública,LIT,LIT_comparacao,—,Publicidade & Marketing,—,"Pesquisas de mercado e de opinião (FIRJAN2025, p. 9: segmento P&M inclui pesquisa de mercado)."
+82300,"Atividades de organização de eventos, exceto culturais e esportivos",LIT,LIT_comparacao,—,Publicidade & Marketing,—,"Organização de eventos, exceto culturais e esportivos (FIRJAN2025, p. 9)."

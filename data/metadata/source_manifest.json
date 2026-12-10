@@ -1,0 +1,218 @@
+{
+ "generated_at": "2026-12-10T12:25:02+00:00",
+ "sources": {
+  "bcb_sgs": {
+   "n_files": 1,
+   "bytes": 11931,
+   "first_collected": "2026-12-10T11:12:36+00:00",
+   "last_collected": "2026-12-10T11:12:36+00:00",
+   "set_sha256": "e83dd9314e13f1a2ea310b4bd98d79003abebfcb9bb018e9c773c6f5f3a46f23",
+   "files": [
+    {
+     "file": "data/raw/bcb_sgs/sgs_433_ipca.json",
+     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=01%2F01%2F2000",
+     "collected_at": "2026-12-10T11:12:36+00:00",
+     "bytes": 11931,
+     "sha256": "8d8927005552f542cfe191a12e47eca8df5d075e832bc4c3aa0da2e1ee08090f"
+    }
+   ]
+  },
+  "ibge_agregados": {
+   "n_files": 5,
+   "bytes": 249578,
+   "first_collected": "2026-12-10T11:03:17+00:00",
+   "last_collected": "2026-12-10T11:12:26+00:00",
+   "set_sha256": "9ef563b56954fc4694b06f87d7eae357fe6340a4afbc93273d2f72543e094ca3",
+   "files": [
+    {
+     "file": "data/raw/ibge_agregados/metadados_1685.json",
+     "url": "https://servicodados.ibge.gov.br/api/v3/agregados/1685/metadados",
+     "collected_at": "2026-12-10T11:03:30+00:00",
+     "bytes": 1373,
+     "sha256": "ea3150b697a4857eaaa7e82b219017fdbe1291c01864ee552995f0a4e7b0651e"
+    },
+    {
+     "file": "data/raw/ibge_agregados/metadados_5938.json",
+     "url": "https://servicodados.ibge.gov.br/api/v3/agregados/5938/metadados",
+     "collected_at": "2026-12-10T11:12:26+00:00",
+     "bytes": 12058,
+     "sha256": "095d618c940e99bf0bae617cb1e5b081da2394fa1dbd16c00cd44f805cdb35a4"
+    },
+    {
+     "file": "data/raw/ibge_agregados/metadados_6450.json",
+     "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6450/metadados",
+     "collected_at": "2026-12-10T11:03:22+00:00",
+     "bytes": 117416,
+     "sha256": "2eaaae0c59bced4ff008f4f37dd486a0eb22875c011bef96fa529d1d85e8dc6b"
+    },
+    {
+     "file": "data/raw/ibge_agregados/metadados_9509.json",
+     "url": "https://servicodados.ibge.gov.br/api/v3/agregados/9509/metadados",
+     "collected_at": "2026-12-10T11:03:26+00:00",
+     "bytes": 1344,
+     "sha256": "1a7d18b3eb6dc5f683ded3d9615e04aff843c185b710f0159e5eb412dc04498c"
+    },
+    {
+     "file": "data/raw/ibge_agregados/metadados_9528.json",
+     "url": "https://servicodados.ibge.gov.br/api/v3/agregados/9528/metadados",
+     "collected_at": "2026-12-10T11:03:17+00:00",
+     "bytes": 117387,
+     "sha256": "afb1341f98886f22382675bfdaeaadc4d483fe6d3bce9a7a234923b85b543a0e"
+    }
+   ]
+  },
+  "ibge_cnae": {
+   "n_files": 2,
+   "bytes": 4406858,
+   "first_collected": "2026-12-10T11:05:01+00:00",
+   "last_collected": "2026-12-10T11:05:07+00:00",
+   "set_sha256": "d576229f822c8be44fd1ead53e703a0ba9d00e340e16a36ed7dc1cbd8d047108",
+   "files": [
+    {
+     "file": "data/raw/ibge_cnae/cnae_classes.json",
+     "url": "https://servicodados.ibge.gov.br/api/v2/cnae/classes",
+     "collected_at": "2026-12-10T11:05:01+00:00",
+     "bytes": 758607,
+     "sha256": "79a99d49b0c5a578c50860485970e025762e5e9ea346e486b5e0105266b4c846"
+    },
+    {
+     "file": "data/raw/ibge_cnae/cnae_subclasses.json",
+     "url": "https://servicodados.ibge.gov.br/api/v2/cnae/subclasses",
+     "collected_at": "2026-12-10T11:05:07+00:00",
+     "bytes": 3648251,
+     "sha256": "787e14982265b0ffedf5f0180cbec8a2ea64d117fca459b76608ebc99dd668a7"
+    }
+   ]
+  },
+  "ibge_localidades": {
+   "n_files": 1,
+   "bytes": 2372053,
+   "first_collected": "2026-12-10T11:11:54+00:00",
+   "last_collected": "2026-12-10T11:11:54+00:00",
+   "set_sha256": "0e15d012b694c09c4f194fd2354dd0a22c63e877a50f20bf475c8484a17c623d",
+   "files": [
+    {
+     "file": "data/raw/ibge_localidades/municipios.json",
+     "url": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios?view=nivelado",
+     "collected_at": "2026-12-10T11:11:54+00:00",
+     "bytes": 2372053,
+     "sha256": "28df854e73f8664a78049fed4bd0ca281047cb69dff73ae7e3660812938feb98"
+    }
+   ]
+  },
+  "ibge_malhas": {
+   "n_files": 2,
+   "bytes": 3704140,
+   "first_collected": "2026-12-10T11:11:59+00:00",
+   "last_collected": "2026-12-10T11:12:03+00:00",
+   "set_sha256": "1de911913ebcc43d22dab765843add77756350f7f22a617ae9d81c9f89beadb9",
+   "files": [
+    {
+     "file": "data/raw/ibge_malhas/municipios_BR_minima.geojson",
+     "url": "https://servicodados.ibge.gov.br/api/v3/malhas/paises/BR?intrarregiao=municipio&qualidade=minima&formato=application%2Fvnd.geo%2Bjson",
+     "collected_at": "2026-12-10T11:11:59+00:00",
+     "bytes": 3605638,
+     "sha256": "5efffedf8772dc8654322affafac4e3e8b001839e7c2af5cab4eb1094dcd6240"
+    },
+    {
+     "file": "data/raw/ibge_malhas/ufs_BR_minima.geojson",
+     "url": "https://servicodados.ibge.gov.br/api/v3/malhas/paises/BR?intrarregiao=UF&qualidade=minima&formato=application%2Fvnd.geo%2Bjson",
+     "collected_at": "2026-12-10T11:12:03+00:00",
+     "bytes": 98502,
+     "sha256": "07c671aa87aa1ab296c446de6294df9827112782537b996c0a160284907e7c0f"
+    }
+   ]
+  },
+  "ibge_munic": {
+   "n_files": 1,
+   "bytes": 18796622,
+   "first_collected": "2026-12-10T11:02:18+00:00",
+   "last_collected": "2026-12-10T11:02:18+00:00",
+   "set_sha256": "529270560e0cc545ab7037b37569af1cbfaab9557ea4a0d41ffce1412f955675",
+   "files": [
+    {
+     "file": "data/raw/ibge_munic/2021/Base_MUNIC_2021_20240425.xlsx",
+     "url": null,
+     "collected_at": "2026-12-10T11:02:18+00:00",
+     "bytes": 18796622,
+     "sha256": "cc3b942c2885798e767100766c3b2888e31d1eca42b796538af2cfc3e76edb4e"
+    }
+   ]
+  },
+  "ibge_sidra": {
+   "n_files": 415,
+   "bytes": 991506029,
+   "first_collected": "2026-12-10T11:07:22+00:00",
+   "last_collected": "2026-12-10T11:42:57+00:00",
+   "set_sha256": "359bedd7cd09e3334a4aef0bbb571ea76f7995878ec511497f0813b669d99e3c",
+   "example_url": "https://apisidra.ibge.gov.br/values/t/1685/n6/all/v/706/p/2017?formato=json"
+  },
+  "mte_cbo": {
+   "n_files": 6,
+   "bytes": 472341,
+   "first_collected": "2026-12-10T11:02:14+00:00",
+   "last_collected": "2026-12-10T11:02:15+00:00",
+   "set_sha256": "398309d2950855c5071a880877377f89c6158d6848ef4fb83d084f407cc65d2f",
+   "files": [
+    {
+     "file": "data/raw/mte_cbo/cbo2002-familia.csv",
+     "url": null,
+     "collected_at": "2026-12-10T11:02:14+00:00",
+     "bytes": 33361,
+     "sha256": "76a56fa0d2d5844c0f470cca74a560c48400455dff4ec306fb2a2672f8c0f928"
+    },
+    {
+     "file": "data/raw/mte_cbo/cbo2002-grande-grupo.csv",
+     "url": null,
+     "collected_at": "2026-12-10T11:02:15+00:00",
+     "bytes": 1354,
+     "sha256": "cad67f4971a9ff1eb47129c1f43e733b792c034b1f9fd18476bed3b14e55da4f"
+    },
+    {
+     "file": "data/raw/mte_cbo/cbo2002-ocupacao.csv",
+     "url": null,
+     "collected_at": "2026-12-10T11:02:14+00:00",
+     "bytes": 108256,
+     "sha256": "ad6d51d5d139125b15ea746464b2a39fa832ae295cdb6aa63dc7eddf2d2bed00"
+    },
+    {
+     "file": "data/raw/mte_cbo/cbo2002-sinonimo.csv",
+     "url": null,
+     "collected_at": "2026-12-10T11:02:15+00:00",
+     "bytes": 296747,
+     "sha256": "d49e700161106e0da7e69083db97d0a94ec6d7feed3ab874da5a0cd175a1ace1"
+    },
+    {
+     "file": "data/raw/mte_cbo/cbo2002-subgrupo-principal.csv",
+     "url": null,
+     "collected_at": "2026-12-10T11:02:14+00:00",
+     "bytes": 6424,
+     "sha256": "0e74bcd22818be529eb1c737ecc463c034d730194ecd1f241723c617cc6853b7"
+    },
+    {
+     "file": "data/raw/mte_cbo/cbo2002-subgrupo.csv",
+     "url": null,
+     "collected_at": "2026-12-10T11:02:14+00:00",
+     "bytes": 26199,
+     "sha256": "f9c7dd232da09330e248b42c9e2002ba7a1379de7c5479d6e0dbccf62f3fec69"
+    }
+   ]
+  },
+  "salic": {
+   "n_files": 209,
+   "bytes": 531244025,
+   "first_collected": "2026-12-10T11:11:15+00:00",
+   "last_collected": "2026-12-10T12:05:18+00:00",
+   "set_sha256": "73d33d29a1d5bfa55c0595b1d180f246494feedbc7cf0177630ec5d7125a4297",
+   "example_url": "https://api.salic.cultura.gov.br/api/v1/projetos?limit=100&format=json&ano_projeto=20&offset=0"
+  },
+  "siconfi": {
+   "n_files": 16711,
+   "bytes": 1021477100,
+   "first_collected": "2026-12-10T11:01:45+00:00",
+   "last_collected": "2026-12-10T11:58:49+00:00",
+   "set_sha256": "97ddf23c1cece8409732da71d68b86474f3a32d670992c2f513c75845db0de60",
+   "example_url": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/dca?an_exercicio=2022&no_anexo=DCA-Anexo+I-E&id_ente=1100015"
+  }
+ }
+}

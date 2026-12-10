@@ -1,0 +1,25 @@
+# Dependências e ambientes
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Build
+dist/
+*.tsbuildinfo
+# Dados brutos e intermediários (reproduzíveis pelo pipeline)
+data/raw/
+data/interim/
+*.7z
+# Testes e2e
+test-results/
+playwright-report/
+# Segredos e ambiente local
+.env
+.env.*
+!.env.example
+# Sistema
+.DS_Store
+Thumbs.db
+.ruff_cache/

@@ -1,0 +1,7 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    { "name": "Pipeline: publicar", "type": "debugpy", "request": "launch", "module": "pipeline", "args": ["publicar"], "cwd": "${workspaceFolder}" },
+    { "name": "Pipeline: relatórios", "type": "debugpy", "request": "launch", "module": "pipeline", "args": ["relatorios"], "cwd": "${workspaceFolder}" }
+  ]
+}

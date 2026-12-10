@@ -1,0 +1,1 @@
+{"disponivel":false,"motivo":"Microdados da RAIS distribuídos apenas por FTP; executar `python -m pipeline rais --anos 2023` localmente (DEPLOYMENT_GUIDE.md)."}

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Se usar esta plataforma ou seus dados, cite-a conforme abaixo."
+title: "Atlas da Economia Criativa Brasileira: inteligência econômica, territorial, produtiva e institucional"
+type: software
+version: 1.0.0
+date-released: 2026-12-10
+license: MIT
+authors:
+  - family-names: "Silva"
+    given-names: "Lara Beatriz de Carvalho"
+keywords:
+  - economia criativa
+  - indústria criativa
+  - desenvolvimento regional
+  - quociente locacional
+  - Brasil
+  - Rio de Janeiro
+abstract: >-
+  Plataforma aberta de pesquisa que integra registros administrativos e estatísticas
+  oficiais (CEMPRE, MUNIC, SICONFI, SALIC) para investigar a localização, a especialização,
+  o dinamismo e as condições institucionais da economia criativa nos 5.570 municípios
+  brasileiros. Inclui a classificação COAOC v1.0, indicadores com fichas metodológicas,
+  hipóteses testadas e pipeline reprodutível.

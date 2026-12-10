@@ -1,0 +1,20 @@
+[project]
+name = "atlas-da-economia-criativa"
+version = "1.0.0"
+description = "Atlas da Economia Criativa Brasileira — pipeline de dados, indicadores e relatórios"
+authors = [{ name = "Lara Beatriz de Carvalho Silva" }]
+license = { text = "MIT" }
+requires-python = ">=3.11"
+readme = "README.md"
+
+[tool.pytest.ini_options]
+testpaths = ["tests/statistical", "tests/data-quality", "tests/unit", "tests/integration"]
+markers = ["network: testes que acessam fontes reais (desativados por padrão; use -m network)"]
+addopts = "-q -m 'not network'"
+
+[tool.ruff]
+line-length = 130
+
+[tool.ruff.lint.per-file-ignores]
+# lambdas aplicadas imediatamente dentro do laço (DataFrame.apply): o aviso de captura tardia não se aplica
+"pipeline/transformation/gold.py" = ["B023"]

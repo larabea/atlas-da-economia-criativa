@@ -1,0 +1,496 @@
+# Registro central de indicadores do Atlas da Economia Criativa Brasileira
+# Fonte única para tooltips, fichas metodológicas, gráficos, relatórios, dicionário e página de metodologia.
+# Categorias: A = consolidado na literatura; B = adaptado; C = proposto pelo Atlas (proposta operacional, não validada internacionalmente).
+versao_registro: "1.0.0"
+data_revisao: "2026-12-10"
+indicadores:
+  - id: ql
+    nome: Quociente Locacional
+    sigla: QL
+    categoria: A
+    dimensao_mdct: Estrutura produtiva
+    definicao_conceitual: Especialização relativa de um território em um conjunto de atividades, comparada a uma referência.
+    definicao_operacional: Participação do pessoal ocupado criativo no total do território dividida pela mesma participação no Brasil.
+    formula: "QL(i,s) = [E(i,s)/E(i)] / [E(BR,s)/E(BR)]"
+    numerador: Participação do universo criativo no pessoal ocupado do território
+    denominador: Participação do universo criativo no pessoal ocupado do Brasil
+    unidade: razão adimensional
+    periodicidade: anual
+    universo: R1, R2, R3 ou LIT (COAOC)
+    fonte: IBGE/CEMPRE (tabelas 9528, 9509, 6450, 1685); RAIS (execução local)
+    referencia: "ISARD, W. Methods of regional analysis. Cambridge: MIT Press, 1960. Uso no tema: RAMALHO; FIGUEIREDO, Geosul, 2026, p. 38."
+    restricoes_territoriais: Municípios com células em sigilo têm QL calculado sobre soma divulgada (limite inferior) e são sinalizados.
+    dados_ausentes: Sem pessoal ocupado total → indisponível.
+    denominador_zero: Indisponível (NaN), nunca zero.
+    interpretacao: "> 1 indica especialização relativa; não indica competitividade."
+    limitacoes: Sensível a pequenos números; exige critério de massa crítica; depende da delimitação do universo (ver ISMC).
+    versao: "1.0"
+    testes: [tests/statistical/test_indicators.py::test_ql_manual, test_ql_denominador_zero_retorna_nan, test_ql_frame_soma_ponderada_igual_um]
+  - id: shift_share
+    nome: Decomposição Shift-Share
+    sigla: SS
+    categoria: A
+    dimensao_mdct: Dinamismo e resiliência
+    definicao_conceitual: Separa a variação do emprego em crescimento nacional, efeito estrutural e efeito diferencial.
+    definicao_operacional: Aplicada classe a classe (CNAE) e somada para o universo R2 por UF.
+    formula: "Δ = e0·g + e0·(g_s − g) + e0·(g_is − g_s)"
+    numerador: —
+    denominador: —
+    unidade: pessoas ocupadas
+    periodicidade: janelas dentro da mesma série (A ou B)
+    universo: R2
+    fonte: IBGE/CEMPRE
+    referencia: "DUNN, E. S. A statistical and analytical technique for regional analysis. Papers of the Regional Science Association, v. 6, p. 97-112, 1960."
+    restricoes_territoriais: UF (dados de classe integralmente divulgados).
+    dados_ausentes: Classe ignorada se ausente em qualquer extremo; número de classes usadas é publicado.
+    denominador_zero: Classe ignorada.
+    interpretacao: Componente diferencial positivo = crescimento acima do esperado pela estrutura; não é efeito causal de política.
+    limitacoes: Depende do período e da desagregação; resultado contábil, não explicativo.
+    versao: "1.0"
+    testes: [test_shift_share_identidade_contabil]
+  - id: hhi
+    nome: Índice Herfindahl-Hirschman
+    sigla: HHI
+    categoria: A
+    dimensao_mdct: Estrutura produtiva
+    definicao_conceitual: Concentração de uma distribuição entre unidades.
+    definicao_operacional: Soma dos quadrados das participações (0–1).
+    formula: "HHI = Σ p_i²"
+    numerador: —
+    denominador: —
+    unidade: 0–1
+    periodicidade: anual
+    universo: variável
+    fonte: diversas
+    referencia: "HIRSCHMAN, A. O. The paternity of an index. American Economic Review, v. 54, n. 5, p. 761, 1964."
+    restricoes_territoriais: Mesmo conjunto de unidades nas comparações.
+    dados_ausentes: Excluídos.
+    denominador_zero: Indisponível.
+    interpretacao: Valores maiores = maior concentração.
+    limitacoes: Sensível ao número de unidades.
+    versao: "1.0"
+    testes: [test_hhi_monopolio_e_uniforme]
+  - id: gini
+    nome: Coeficiente de Gini
+    sigla: Gini
+    categoria: A
+    dimensao_mdct: Financiamento e circulação
+    definicao_conceitual: Desigualdade de uma distribuição (área entre a curva de Lorenz e a diagonal).
+    definicao_operacional: Aplicado à distribuição territorial (municípios) — concentração territorial, não desigualdade individual.
+    formula: "G = 1 − 2∫L(p)dp"
+    numerador: —
+    denominador: —
+    unidade: 0–1
+    periodicidade: anual
+    universo: variável
+    fonte: diversas
+    referencia: "GINI, C. Variabilità e mutabilità. Bologna: Tipografia di Paolo Cuppini, 1912."
+    restricoes_territoriais: —
+    dados_ausentes: Excluídos.
+    denominador_zero: Indisponível.
+    interpretacao: 0 = igualdade; 1 = concentração total.
+    limitacoes: Não calculado a partir de médias municipais para inferir desigualdade individual.
+    versao: "1.0"
+    testes: [test_gini_igualdade_e_extremo, test_gini_exemplo_classico]
+  - id: theil
+    nome: Índice T de Theil
+    sigla: Theil-T
+    categoria: A
+    dimensao_mdct: Financiamento e circulação
+    definicao_conceitual: Medida de entropia generalizada da desigualdade.
+    definicao_operacional: "(1/N) Σ (x/μ) ln(x/μ)"
+    formula: "T = (1/N) Σ (x_i/μ) ln(x_i/μ)"
+    numerador: —
+    denominador: —
+    unidade: 0–ln N
+    periodicidade: anual
+    universo: variável
+    fonte: diversas
+    referencia: "THEIL, H. Economics and information theory. Amsterdam: North-Holland, 1967."
+    restricoes_territoriais: —
+    dados_ausentes: Excluídos.
+    denominador_zero: Indisponível.
+    interpretacao: Maior = mais desigual; decomponível.
+    limitacoes: Escala depende de N.
+    versao: "1.0"
+    testes: [test_theil_igualdade_e_maximo]
+  - id: moran
+    nome: Índice de Moran (global e local)
+    sigla: I de Moran / LISA
+    categoria: A
+    dimensao_mdct: Estrutura produtiva
+    definicao_conceitual: Autocorrelação espacial.
+    definicao_operacional: "log(1+QL de estabelecimentos R2), todos os municípios; matrizes Queen, Rook e KNN(6); 999 permutações no I global. LISA: 9.999 permutações condicionais, pseudo p unilateral na direção observada, correção FDR (Benjamini-Hochberg) a 5%. Robustez: QL de pessoal ocupado na amostra sem sigilo."
+    formula: "I = (N/W) Σ_ij w_ij (x_i − x̄)(x_j − x̄) / Σ_i (x_i − x̄)²"
+    numerador: —
+    denominador: —
+    unidade: adimensional
+    periodicidade: anual
+    universo: R2
+    fonte: IBGE/CEMPRE; IBGE Malhas
+    referencia: "MORAN, P. A. P. Notes on continuous stochastic phenomena. Biometrika, v. 37, p. 17-23, 1950; ANSELIN, L. Local indicators of spatial association — LISA. Geographical Analysis, v. 27, n. 2, p. 93-115, 1995."
+    restricoes_territoriais: Municípios sem sigilo no universo; ilhas recebem vizinho KNN(1).
+    dados_ausentes: Excluídos da amostra.
+    denominador_zero: —
+    interpretacao: I > 0 indica agrupamento de valores semelhantes.
+    limitacoes: Sensível à matriz de vizinhança (publicamos três). Estabelecimentos medem presença de unidades, não emprego; a amostra de pessoal ocupado sem sigilo é esparsa.
+    versao: "1.0"
+    testes: [tests/statistical/test_spatial.py]
+  - id: rca
+    nome: Vantagem Comparativa Revelada
+    sigla: VCR
+    categoria: A
+    dimensao_mdct: Financiamento e circulação
+    definicao_conceitual: Especialização exportadora relativa.
+    definicao_operacional: Implementada na biblioteca; aplicação a bens criativos aguarda correspondência NCM/SH verificada.
+    formula: "VCR = (X_ij/X_i)/(X_wj/X_w)"
+    numerador: —
+    denominador: —
+    unidade: razão
+    periodicidade: anual
+    universo: bens criativos (pendente)
+    fonte: Comex Stat (pendente)
+    referencia: "BALASSA, B. Trade liberalisation and revealed comparative advantage. The Manchester School, v. 33, n. 2, p. 99-123, 1965."
+    restricoes_territoriais: —
+    dados_ausentes: —
+    denominador_zero: Indisponível.
+    interpretacao: "> 1 vantagem revelada."
+    limitacoes: Bens apenas; serviços criativos não captados.
+    versao: "1.0"
+    testes: [test_rca]
+  - id: idrc
+    nome: Indicador de Dinamismo Relativo Criativo
+    sigla: IDRC
+    categoria: C
+    dimensao_mdct: Dinamismo e resiliência
+    definicao_conceitual: Diferença entre o crescimento do emprego criativo e o do emprego total do território.
+    definicao_operacional: "Taxas decimais na mesma série (A ou B). Versão de pessoal ocupado: apenas municípios sem sigilo nos dois anos e base positiva. Versão de estabelecimentos (unidades locais, sem sigilo): exige 10 ou mais estabelecimentos criativos no ano inicial."
+    formula: "IDRC(i,t) = 100 × (gEC − gET)"
+    numerador: —
+    denominador: —
+    unidade: pontos percentuais
+    periodicidade: anual ou janela plurianual
+    universo: R2 (padrão)
+    fonte: IBGE/CEMPRE; RAIS (execução local)
+    referencia: "Proposta operacional do Atlas. Medidas semelhantes: diferencial de crescimento usado na literatura de shift-share (DUNN, 1960)."
+    restricoes_territoriais: Base zero → indisponível.
+    dados_ausentes: Indisponível.
+    denominador_zero: Indisponível.
+    interpretacao: Positivo = criativo cresce mais que o total; não implica crescimento absoluto positivo. Sempre exibido com as duas taxas.
+    limitacoes: Volátil em pequenos números; sujeito a reclassificação de CNAE pelas empresas.
+    versao: "1.0 (sujeito a validação)"
+    testes: [test_idrc_positivo_com_queda_absoluta, test_idrc_base_zero]
+  - id: itci
+    nome: Indicador de Transversalidade Criativa Industrial
+    sigla: ITCI
+    categoria: C
+    dimensao_mdct: Inovação e transversalidade industrial
+    definicao_conceitual: Incorporação de ocupações criativas na indústria de transformação.
+    definicao_operacional: Vínculos em ocupações COAOC (CBO) em estabelecimentos da seção C da CNAE / total da seção C. Versão restrita a classes não criativas.
+    formula: "ITCI = 100 × OC_IND / ET_IND"
+    numerador: Vínculos criativos (CBO) na indústria de transformação
+    denominador: Vínculos totais na indústria de transformação
+    unidade: "%"
+    periodicidade: anual
+    universo: COAOC CBO R2
+    fonte: RAIS (CNAE × CBO) — aguardando execução local
+    referencia: "Proposta operacional do Atlas inspirada no Creative Trident (HIGGS; CUNNINGHAM; BAKHSHI, 2008) e na seção 'Os Criativos na Indústria Clássica' (FIRJAN, 2025, p. 58-62)."
+    restricoes_territoriais: —
+    dados_ausentes: Indisponível.
+    denominador_zero: Indisponível.
+    interpretacao: Não mede contribuição monetária ao PIB industrial.
+    limitacoes: CBO aproxima competências.
+    versao: "1.0 (implementado e testado; dados pendentes)"
+    testes: [test_itci_iicc]
+  - id: iicc
+    nome: Indicador de Intensidade de Competências Criativas
+    sigla: IICC
+    categoria: C
+    dimensao_mdct: Trabalho e talentos
+    definicao_conceitual: Participação de ocupações criativas no emprego de cada atividade.
+    definicao_operacional: 100 × OC / ET por CNAE, segmento, território e ano.
+    formula: "IICC = 100 × OC(i,s,t)/ET(i,s,t)"
+    numerador: Vínculos em ocupações criativas
+    denominador: Vínculos totais da atividade
+    unidade: "%"
+    periodicidade: anual
+    universo: COAOC CBO
+    fonte: RAIS — aguardando execução local
+    referencia: "Proposta operacional do Atlas; relacionada a medidas de intensidade criativa (BAKHSHI; FREEMAN; HIGGS, A dynamic mapping of the UK's creative industries, NESTA, 2013)."
+    restricoes_territoriais: —
+    dados_ausentes: Indisponível.
+    denominador_zero: Indisponível.
+    interpretacao: Aproximação das competências mobilizadas.
+    limitacoes: Classificação ocupacional é proxy.
+    versao: "1.0"
+    testes: [test_itci_iicc]
+  - id: idsc
+    nome: Indicador de Diversificação Setorial Criativa
+    sigla: IDSC
+    categoria: B
+    dimensao_mdct: Estrutura produtiva
+    definicao_conceitual: Diversidade da estrutura produtiva criativa entre grupos.
+    definicao_operacional: "Entropia de Shannon normalizada por ln K com K fixo = nº de grupos do universo R3 (7). Versão de pessoal ocupado não calculada quando há sigilo no universo; versão de estabelecimentos (unidades locais) com cobertura completa."
+    formula: "IDSC = −100 × Σ p_s ln p_s / ln K"
+    formula_original: "H = −Σ p_s ln p_s (SHANNON, 1948)"
+    justificativa_adaptacao: Normalização por K fixo permite comparação entre territórios; evita inflar diversificação em municípios com poucos grupos observados.
+    numerador: Entropia observada
+    denominador: ln K
+    unidade: 0–100
+    periodicidade: anual
+    universo: R3
+    fonte: IBGE/CEMPRE
+    referencia: "SHANNON, C. E. A mathematical theory of communication. Bell System Technical Journal, v. 27, p. 379-423, 1948; FRENKEN, K.; VAN OORT, F.; VERBURG, T. Related variety, unrelated variety and regional economic growth. Regional Studies, v. 41, n. 5, p. 685-697, 2007."
+    restricoes_territoriais: Sigilo reduz o número de grupos observados → leitura como limite.
+    dados_ausentes: Sem pessoal ocupado criativo → indisponível.
+    denominador_zero: —
+    interpretacao: Maior = mais diversificado; não implica produtividade.
+    limitacoes: Depende do agrupamento escolhido.
+    versao: "1.0"
+    testes: [test_idsc_uniforme_e_concentrado, test_idsc_rejeita_k_menor_que_observados]
+  - id: ipec
+    nome: Indicador de Persistência da Especialização Criativa
+    sigla: IPEC
+    categoria: C
+    dimensao_mdct: Dinamismo e resiliência
+    definicao_conceitual: Distingue especializações sustentadas de ocorrências pontuais.
+    definicao_operacional: "% de anos válidos com QL ≥ 1 e massa crítica ≥ 50 pessoas ocupadas (R2); série A 2017–2021 (mín. 4 anos) e série B 2022–2024 (mín. 3 anos), separadas."
+    formula: "IPEC = 100 × N_esp / N_valid"
+    numerador: Anos especializados com massa crítica
+    denominador: Anos válidos (sem sigilo)
+    unidade: "%"
+    periodicidade: janela
+    universo: R2
+    fonte: IBGE/CEMPRE
+    referencia: "Proposta operacional do Atlas; persistência de especialização é tema de RAMALHO; FIGUEIREDO (2026, p. 46-52) e da literatura de clusters."
+    restricoes_territoriais: Anos com sigilo não são válidos.
+    dados_ausentes: Cobertura mínima exigida.
+    denominador_zero: Indisponível.
+    interpretacao: Limiares são parâmetros operacionais (ver sensibilidade).
+    limitacoes: Janela curta na série B.
+    versao: "1.0"
+    testes: [test_ipec, test_ipec_cobertura_insuficiente]
+  - id: ircc
+    nome: Indicador de Recuperação Conjuntural Criativa
+    sigla: IRCC
+    categoria: C
+    dimensao_mdct: Dinamismo e resiliência
+    definicao_conceitual: Recuperação após retração documentada.
+    definicao_operacional: "Evento: 2020 (pandemia de covid-19). E_pre = 2019; E_min = 2020; E_t = 2021 (série A, sem quebra)."
+    formula: "IRCC = 100 × (E_t − E_min)/(E_pre − E_min)"
+    numerador: Recuperação
+    denominador: Perda
+    unidade: "%"
+    periodicidade: por evento
+    universo: R2 e grupos
+    fonte: IBGE/CEMPRE
+    referencia: "Proposta operacional do Atlas; relacionada a medidas de resiliência regional (MARTIN, R. Regional economic resilience, hysteresis and recessionary shocks. Journal of Economic Geography, v. 12, n. 1, p. 1-32, 2012)."
+    restricoes_territoriais: Só calculado se E_pre > E_min.
+    dados_ausentes: Indisponível.
+    denominador_zero: Indisponível.
+    interpretacao: 0 = mínimo; 100 = recuperou; > 100 superou; negativo = piora.
+    limitacoes: Sem truncamento; sensível ao evento definido.
+    versao: "1.0"
+    testes: [test_ircc_casos]
+  - id: ivoc
+    nome: Indicador de Vulnerabilidade Ocupacional Criativa (painel)
+    sigla: IVOC
+    categoria: C
+    dimensao_mdct: Trabalho e talentos
+    definicao_conceitual: Vulnerabilidade associada à movimentação do emprego formal.
+    definicao_operacional: Painel de taxa de desligamento, rotatividade (mín(adm, desl)/estoque médio), frequência de saldo negativo, variação da remuneração real e instabilidade (CV). Composto NÃO construído antes da avaliação de redundância.
+    formula: "Rotatividade = min(A, D)/estoque médio"
+    numerador: —
+    denominador: Estoque médio
+    unidade: "%"
+    periodicidade: mensal/anual
+    universo: COAOC CBO
+    fonte: Novo CAGED + RAIS — aguardando execução local
+    referencia: "Definição de rotatividade conforme DIEESE. Rotatividade no mercado de trabalho brasileiro. São Paulo: DIEESE, 2016."
+    restricoes_territoriais: —
+    dados_ausentes: Indisponível.
+    denominador_zero: Indisponível.
+    interpretacao: Não é sinônimo de informalidade ou precarização.
+    limitacoes: Apenas emprego formal.
+    versao: "1.0 (painel)"
+    testes: [test_ivoc_painel]
+  - id: icic
+    nome: Indicador de Capacidades Institucionais para a Criatividade
+    sigla: ICIC
+    categoria: C
+    dimensao_mdct: Governança e capacidades institucionais
+    definicao_conceitual: Presença de instrumentos institucionais observáveis de gestão cultural.
+    definicao_operacional: "Componentes MUNIC 2021: órgão gestor (MCUL01), conselho (MCUL19), fundo (MCUL33), plano (MCUL10, existente com ou sem lei). Pesos iguais (exploratório). Variantes: +lei de patrimônio e conferência; conselho ativo."
+    formula: "ICIC = 100 × Σ w_j x_ij / Σ w_j"
+    numerador: Instrumentos presentes ponderados
+    denominador: Soma dos pesos
+    unidade: 0–100
+    periodicidade: conforme MUNIC
+    universo: municípios
+    fonte: IBGE/MUNIC 2021 (bloco Cultura)
+    referencia: "Proposta operacional do Atlas. Componentes inspirados no 'CPF da cultura' do Sistema Nacional de Cultura (Lei nº 14.835/2024) e em estudos sobre capacidades estatais (GOMIDE, A. A.; PIRES, R. R. C. (Org.). Capacidades estatais e democracia. Brasília: Ipea, 2014)."
+    restricoes_territoriais: —
+    dados_ausentes: Recusa/não informou → ausente (versão parcial separada), nunca zero.
+    denominador_zero: —
+    interpretacao: Presença formal não é capacidade efetiva; conselho existente pode estar inativo.
+    limitacoes: Corte transversal 2021.
+    versao: "1.0"
+    testes: [test_icic_completo_e_ausente_nao_vira_zero, test_icic_pesos]
+  - id: iefc
+    nome: Indicador de Esforço Fiscal Cultural
+    sigla: IEFC
+    categoria: C
+    dimensao_mdct: Governança e capacidades institucionais
+    definicao_conceitual: Participação da cultura na despesa municipal.
+    definicao_operacional: "Despesa liquidada na função 13 / despesa liquidada exceto intraorçamentária (DCA Anexo I-E)."
+    formula: "IEFC = 100 × DC/DT"
+    numerador: Despesa liquidada, função Cultura
+    denominador: Despesa liquidada total exceto intraorçamentária
+    unidade: "%"
+    periodicidade: anual
+    universo: municípios declarantes
+    fonte: Tesouro Nacional/SICONFI
+    referencia: "Proposta operacional do Atlas; razão de composição da despesa usada em estudos de finanças culturais (p. ex., IBGE, Sistema de Informações e Indicadores Culturais)."
+    restricoes_territoriais: Municípios sem DCA → indisponível.
+    dados_ausentes: DCA ausente → indisponível; DCA sem função 13 → 0 declarado.
+    denominador_zero: Indisponível.
+    interpretacao: Não equivale a financiamento da economia criativa.
+    limitacoes: Classificação funcional varia entre entes.
+    versao: "1.0"
+    testes: [test_iefc_iacf_irec]
+  - id: iacf
+    nome: Indicador de Aproveitamento da Captação Financeira
+    sigla: IACF
+    categoria: C
+    dimensao_mdct: Financiamento e circulação
+    definicao_conceitual: Relação entre valores captados e aprovados.
+    definicao_operacional: Coortes pelo ano do projeto (PRONAC); sem truncamento em 100%.
+    formula: "IACF = 100 × VC/VA"
+    numerador: Valor captado
+    denominador: Valor aprovado
+    unidade: "%"
+    periodicidade: coorte
+    universo: projetos SALIC
+    fonte: MinC/SALIC (API pública)
+    referencia: "Proposta operacional do Atlas."
+    restricoes_territoriais: UF do proponente.
+    dados_ausentes: —
+    denominador_zero: Indisponível.
+    interpretacao: Coortes recentes ainda em captação.
+    limitacoes: Captação ≠ execução.
+    versao: "1.0"
+    testes: [test_iefc_iacf_irec]
+  - id: idft
+    nome: Indicador de Descompasso entre Formação e Trabalho
+    sigla: IDFT
+    categoria: B
+    dimensao_mdct: Trabalho e talentos
+    definicao_conceitual: Divergência entre distribuições de concluintes e de admissões.
+    definicao_operacional: Distância de variação total ×100.
+    formula: "IDFT = 50 × Σ|f_s − d_s|"
+    formula_original: "TV(P,Q) = ½ Σ|p − q| (distância de variação total)"
+    justificativa_adaptacao: Escala 0–100 e grupos harmonizados formação × ocupação.
+    numerador: —
+    denominador: —
+    unidade: 0–100
+    periodicidade: anual
+    universo: grupos harmonizados
+    fonte: INEP + Novo CAGED — aguardando
+    referencia: "LEVIN, D. A.; PERES, Y. Markov chains and mixing times. 2. ed. AMS, 2017 (distância de variação total)."
+    restricoes_territoriais: —
+    dados_ausentes: Indisponível.
+    denominador_zero: Indisponível.
+    interpretacao: Diferença de composição; não é déficit absoluto.
+    limitacoes: Mobilidade de concluintes.
+    versao: "1.0"
+    testes: [test_idft_distancia_total]
+  - id: irec
+    nome: Indicador de Remuneração Econômica Criativa
+    sigla: IREC
+    categoria: C
+    dimensao_mdct: Trabalho e talentos
+    definicao_conceitual: Remuneração mediana criativa relativa à de referência.
+    definicao_operacional: Medianas de vínculos (RAIS). Enquanto a RAIS não é processada, o Atlas publica um PROXY distinto (razão de salário médio anual por pessoa ocupada, CEMPRE), identificado como 'remuneração relativa média (CEMPRE)', que NÃO é o IREC.
+    formula: "IREC = 100 × MED_RC/MED_RT"
+    numerador: Mediana criativa
+    denominador: Mediana de referência
+    unidade: índice (100 = equivalência)
+    periodicidade: anual
+    universo: COAOC
+    fonte: RAIS — aguardando
+    referencia: "Proposta operacional do Atlas."
+    restricoes_territoriais: —
+    dados_ausentes: Indisponível.
+    denominador_zero: Indisponível.
+    interpretacao: Diferença bruta; não é prêmio salarial causal.
+    limitacoes: Sem controles de composição.
+    versao: "1.0"
+    testes: [test_iefc_iacf_irec]
+  - id: icct
+    nome: Indicador de Concentração Criativa Territorial
+    sigla: ICCT
+    categoria: B
+    dimensao_mdct: Estrutura produtiva
+    definicao_conceitual: Concentração territorial do emprego criativo relativa ao emprego total.
+    definicao_operacional: Razão de HHIs entre municípios (ou UFs), mesmo conjunto.
+    formula: "ICCT = HHI_C/HHI_T"
+    formula_original: "HHI = Σ s_i² (HIRSCHMAN, 1964)"
+    justificativa_adaptacao: Razão normaliza pela concentração geral da economia.
+    numerador: HHI criativo
+    denominador: HHI total
+    unidade: razão
+    periodicidade: anual
+    universo: R1–LIT
+    fonte: IBGE/CEMPRE
+    referencia: "Adaptado de Herfindahl-Hirschman; hipótese de concentração em RAMALHO; FIGUEIREDO (2026, p. 37-45)."
+    restricoes_territoriais: Mesmo conjunto territorial.
+    dados_ausentes: Sigilo tratado como zero apenas no numerador do HHI municipal (soma divulgada), declarado como limite.
+    denominador_zero: Indisponível.
+    interpretacao: "> 1 = criativo mais concentrado."
+    limitacoes: Não é desigualdade individual.
+    versao: "1.0"
+    testes: [test_icct]
+  - id: ismc
+    nome: Indicador de Sensibilidade à Mensuração Criativa
+    sigla: ISMC
+    categoria: C
+    dimensao_mdct: Sensibilidade metodológica
+    definicao_conceitual: Dependência da mensuração em relação às escolhas classificatórias.
+    definicao_operacional: Amplitude relativa entre os universos R1, R2, R3 e LIT.
+    formula: "ISMC = 100 × (M_max − M_min)/M_max"
+    numerador: Amplitude
+    denominador: Valor máximo
+    unidade: 0–100
+    periodicidade: anual
+    universo: classificações admissíveis
+    fonte: IBGE/CEMPRE
+    referencia: "Proposta operacional do Atlas; problema documentado por MARKUSEN et al. (2008) e FIRJAN (2026, seção 7)."
+    restricoes_territoriais: —
+    dados_ausentes: —
+    denominador_zero: Aplicar só com M_max > 0.
+    interpretacao: Não é intervalo de confiança.
+    limitacoes: Depende do conjunto de classificações consideradas.
+    versao: "1.0"
+    testes: [test_ismc]
+  - id: ipdc
+    nome: Índice de Potencial de Desenvolvimento Criativo (experimental)
+    sigla: IPDC
+    categoria: C
+    dimensao_mdct: Todas
+    definicao_conceitual: Síntese experimental das condições observáveis.
+    definicao_operacional: NÃO PUBLICADO nesta versão — cobertura insuficiente em 3 das 7 dimensões. Biblioteca de composição, normalização com limites fixos e testes implementados.
+    formula: "IPDC = Σ w_d S_d, Σw = 1"
+    numerador: —
+    denominador: —
+    unidade: 0–100
+    periodicidade: —
+    universo: —
+    fonte: —
+    referencia: "OECD; EUROPEAN UNION; JRC. Handbook on constructing composite indicators. Paris: OECD, 2008. DOI: 10.1787/9789264043466-en."
+    restricoes_territoriais: —
+    dados_ausentes: Não publicar composto com cobertura insuficiente.
+    denominador_zero: —
+    interpretacao: Não é ranking nem potencial comprovado.
+    limitacoes: Pesos iguais = cenário de referência, não ponderação comprovada.
+    versao: "1.0 (não publicado)"
+    testes: [test_ipdc_aritmetica_e_geometrica, test_ipdc_cobertura_minima, test_normalizacao_limites_fixos]

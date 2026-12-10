@@ -1,0 +1,307 @@
+codigo_oficial,sistema,cnae_classe,descricao,recorte,grau_certeza
+9001901,CNAE,90019,Produção teatral,R1_nucleo,alta
+9001902,CNAE,90019,Produção musical,R1_nucleo,alta
+9001903,CNAE,90019,Produção de espetáculos de dança,R1_nucleo,alta
+9001904,CNAE,90019,"Produção de espetáculos circenses, de marionetes e similares",R1_nucleo,alta
+9001905,CNAE,90019,"Produção de espetáculos de rodeios, vaquejadas e similares",R1_nucleo,alta
+9001906,CNAE,90019,Atividades de sonorização e de iluminação,R1_nucleo,alta
+9001999,CNAE,90019,"Artes cênicas, espetáculos e atividades complementares não especificadas anteriormente",R1_nucleo,alta
+9002702,CNAE,90027,Restauração de obras de arte,R1_nucleo,alta
+9002701,CNAE,90027,"Atividades de artistas plásticos, jornalistas independentes e escritores",R1_nucleo,alta
+9003500,CNAE,90035,"Gestão de espaços para artes cênicas, espetáculos e outras atividades artísticas",R1_nucleo,média
+9101500,CNAE,91015,Atividades de bibliotecas e arquivos,R1_nucleo,alta
+9102301,CNAE,91023,Atividades de museus e de exploração de lugares e prédios históricos e atrações similares,R1_nucleo,alta
+9102302,CNAE,91023,Restauração e conservação de lugares e prédios históricos,R1_nucleo,alta
+5911101,CNAE,59111,Estúdios cinematográficos,R1_nucleo,alta
+5911102,CNAE,59111,Produção de filmes para publicidade,R1_nucleo,alta
+5911199,CNAE,59111,"Atividades de produção cinematográfica, de vídeos e de programas de televisão não especificadas anteriormente",R1_nucleo,alta
+5912001,CNAE,59120,Serviços de dublagem,R1_nucleo,alta
+5912002,CNAE,59120,Serviços de mixagem sonora em produção audiovisual,R1_nucleo,alta
+5912099,CNAE,59120,"Atividades de pós produção cinematográfica, de vídeos e de programas de televisão não especificadas anteriormente",R1_nucleo,alta
+5920100,CNAE,59201,Atividades de gravação de som e de edição de música,R1_nucleo,alta
+6010100,CNAE,60101,Atividades de rádio,R1_nucleo,média
+6021700,CNAE,60217,Atividades de televisão aberta,R1_nucleo,média
+6022501,CNAE,60225,Programadoras,R1_nucleo,média
+6022502,CNAE,60225,"Atividades relacionadas à televisão por assinatura, exceto programadoras",R1_nucleo,média
+5811500,CNAE,58115,Edição de livros,R1_nucleo,alta
+5812301,CNAE,58123,Edição de jornais diários,R1_nucleo,alta
+5812302,CNAE,58123,Edição de jornais não diários,R1_nucleo,alta
+5813100,CNAE,58131,Edição de revistas,R1_nucleo,alta
+5821200,CNAE,58212,Edição integrada à impressão de livros,R1_nucleo,alta
+5822101,CNAE,58221,Edição integrada à impressão de jornais diários,R1_nucleo,alta
+5822102,CNAE,58221,Edição integrada à impressão de jornais não diários,R1_nucleo,alta
+5823900,CNAE,58239,Edição integrada à impressão de revistas,R1_nucleo,alta
+6391700,CNAE,63917,Agências de notícias,R1_nucleo,média
+7410202,CNAE,74102,Design de interiores,R1_nucleo,alta
+7410203,CNAE,74102,Design de produto,R1_nucleo,alta
+7410299,CNAE,74102,Atividades de design não especificadas anteriormente,R1_nucleo,alta
+7420001,CNAE,74200,"Atividades de produção de fotografias, exceto aérea e submarina",R1_nucleo,alta
+7420002,CNAE,74200,Atividades de produção de fotografias aéreas e submarinas,R1_nucleo,alta
+7420003,CNAE,74200,Laboratórios fotográficos,R1_nucleo,alta
+7420004,CNAE,74200,Filmagem de festas e eventos,R1_nucleo,alta
+7420005,CNAE,74200,Serviços de microfilmagem,R1_nucleo,alta
+7111100,CNAE,71111,Serviços de arquitetura,R1_nucleo,alta
+7311400,CNAE,73114,Agências de publicidade,R1_nucleo,alta
+7312200,CNAE,73122,"Agenciamento de espaços para publicidade, exceto em veículos de comunicação",R2_aplicada,média
+7319001,CNAE,73190,Criação estandes para feiras e exposições,R2_aplicada,média
+7319002,CNAE,73190,Promoção de vendas,R2_aplicada,média
+7319003,CNAE,73190,Marketing direto,R2_aplicada,média
+7319004,CNAE,73190,Consultoria em publicidade,R2_aplicada,média
+7319099,CNAE,73190,Outras atividades de publicidade não especificadas anteriormente,R2_aplicada,média
+6201502,CNAE,62015,Web design,R2_aplicada,média
+6201501,CNAE,62015,Desenvolvimento de programas de computador sob encomenda,R2_aplicada,média
+6202300,CNAE,62023,Desenvolvimento e licenciamento de programas de computador customizáveis,R2_aplicada,média
+6203100,CNAE,62031,Desenvolvimento e licenciamento de programas de computador não customizáveis,R2_aplicada,média
+6319400,CNAE,63194,"Portais, provedores de conteúdo e outros serviços de informação na internet",R2_aplicada,baixa
+3211601,CNAE,32116,Lapidação de gemas,R2_aplicada,média
+3211602,CNAE,32116,Fabricação de artefatos de joalheria e ourivesaria,R2_aplicada,média
+3211603,CNAE,32116,Cunhagem de moedas e medalhas,R2_aplicada,média
+3212400,CNAE,32124,Fabricação de bijuterias e artefatos semelhantes,R2_aplicada,baixa
+5819100,CNAE,58191,"Edição de cadastros, listas e de outros produtos gráficos",R2_aplicada,baixa
+5829800,CNAE,58298,"Edição integrada à impressão de cadastros, listas e de outros produtos gráficos",R2_aplicada,baixa
+5913800,CNAE,59138,"Distribuição cinematográfica, de vídeo e de programas de televisão",R3_ecossistema,alta
+5914600,CNAE,59146,Atividades de exibição cinematográfica,R3_ecossistema,alta
+1811301,CNAE,18113,Impressão de jornais,R3_ecossistema,média
+1811302,CNAE,18113,"Impressão de livros, revistas e outras publicações periódicas",R3_ecossistema,média
+1830001,CNAE,18300,Reprodução de som em qualquer suporte,R3_ecossistema,média
+1830002,CNAE,18300,Reprodução de vídeo em qualquer suporte,R3_ecossistema,média
+1830003,CNAE,18300,Reprodução de software em qualquer suporte,R3_ecossistema,média
+3220500,CNAE,32205,"Fabricação de instrumentos musicais, peças e acessórios",R3_ecossistema,média
+4761001,CNAE,47610,Comércio varejista de livros,R3_ecossistema,baixa
+4761002,CNAE,47610,Comércio varejista de jornais e revistas,R3_ecossistema,baixa
+4761003,CNAE,47610,Comércio varejista de artigos de papelaria,R3_ecossistema,baixa
+4762800,CNAE,47628,"Comércio varejista de discos, cds, dvds e fitas",R3_ecossistema,média
+7722500,CNAE,77225,"Aluguel de fitas de vídeo, dvds e similares",R3_ecossistema,média
+8592901,CNAE,85929,Ensino de dança,R3_ecossistema,alta
+8592902,CNAE,85929,"Ensino de artes cênicas, exceto dança",R3_ecossistema,alta
+8592903,CNAE,85929,Ensino de música,R3_ecossistema,alta
+8592999,CNAE,85929,Ensino de arte e cultura não especificado anteriormente,R3_ecossistema,alta
+9493600,CNAE,94936,Atividades de organizações associativas ligadas à cultura e à arte,R3_ecossistema,média
+212405,CBO,,Analista de desenvolvimento de sistemas,R2_aplicada,baixa
+214105,CBO,,Arquiteto de edificações,R1_nucleo,alta
+214110,CBO,,Arquiteto de interiores,R1_nucleo,alta
+214115,CBO,,Arquiteto de patrimônio,R1_nucleo,alta
+214120,CBO,,Arquiteto paisagista,R1_nucleo,alta
+214125,CBO,,Arquiteto urbanista,R1_nucleo,alta
+214130,CBO,,Urbanista,R1_nucleo,alta
+253110,CBO,,Redator de publicidade,R1_nucleo,alta
+253115,CBO,,Publicitário,R1_nucleo,alta
+253120,CBO,,Diretor de mídia (publicidade),R2_aplicada,média
+253125,CBO,,Diretor de arte (publicidade),R1_nucleo,alta
+253130,CBO,,Diretor de criação,R1_nucleo,alta
+253405,CBO,,Analista de mídias sociais,R2_aplicada,média
+253410,CBO,,Influenciador digital,R2_aplicada,média
+261105,CBO,,Arquivista pesquisador (jornalismo),R1_nucleo,alta
+261110,CBO,,Assessor de imprensa,R1_nucleo,alta
+261115,CBO,,Diretor de redação,R1_nucleo,alta
+261120,CBO,,Editor,R1_nucleo,alta
+261125,CBO,,Jornalista,R1_nucleo,alta
+261130,CBO,,Produtor de texto,R1_nucleo,alta
+261135,CBO,,Repórter (exclusive rádio e televisão),R1_nucleo,alta
+261140,CBO,,Revisor de texto,R1_nucleo,alta
+261205,CBO,,Bibliotecário,R3_ecossistema,média
+261210,CBO,,Documentalista,R3_ecossistema,média
+261215,CBO,,Analista de informações (pesquisador de informações de rede),R3_ecossistema,média
+261305,CBO,,Arquivista,R2_aplicada,alta
+261310,CBO,,Museólogo,R2_aplicada,alta
+261405,CBO,,Filólogo,R1_nucleo,média
+261410,CBO,,Intérprete,R1_nucleo,média
+261415,CBO,,Lingüista,R1_nucleo,média
+261420,CBO,,Tradutor,R1_nucleo,média
+261425,CBO,,Intérprete de língua de sinais,R1_nucleo,média
+261430,CBO,,Audiodescritor,R1_nucleo,média
+261505,CBO,,Autor-roteirista,R1_nucleo,alta
+261510,CBO,,Crítico,R1_nucleo,alta
+261515,CBO,,Escritor de ficção,R1_nucleo,alta
+261520,CBO,,Escritor de não ficção,R1_nucleo,alta
+261525,CBO,,Poeta,R1_nucleo,alta
+261530,CBO,,Redator de textos técnicos,R1_nucleo,alta
+261605,CBO,,Editor de jornal,R1_nucleo,alta
+261610,CBO,,Editor de livro,R1_nucleo,alta
+261615,CBO,,Editor de mídia eletrônica,R1_nucleo,alta
+261620,CBO,,Editor de revista,R1_nucleo,alta
+261625,CBO,,Editor de revista científica,R1_nucleo,alta
+261705,CBO,,Âncora de mídias audiovisuais,R1_nucleo,alta
+261710,CBO,,Comentarista de mídias audiovisuais,R1_nucleo,alta
+261715,CBO,,Locutor de mídias audiovisuais,R1_nucleo,alta
+261730,CBO,,Repórter de mídias audiovisuais,R1_nucleo,alta
+261805,CBO,,Fotógrafo,R1_nucleo,alta
+261810,CBO,,Fotógrafo publicitário,R1_nucleo,alta
+261815,CBO,,Fotógrafo retratista,R1_nucleo,alta
+261820,CBO,,Repórter fotográfico,R1_nucleo,alta
+261905,CBO,,Continuista,R1_nucleo,alta
+261910,CBO,,Assistente de direção (tv),R1_nucleo,alta
+262105,CBO,,Produtor cultural,R1_nucleo,alta
+262110,CBO,,Produtor cinematográfico,R1_nucleo,alta
+262115,CBO,,Produtor de rádio,R1_nucleo,alta
+262120,CBO,,Produtor de teatro,R1_nucleo,alta
+262125,CBO,,Produtor de televisão,R1_nucleo,alta
+262130,CBO,,Tecnólogo em produção fonográfica,R1_nucleo,alta
+262135,CBO,,Tecnólogo em produção audiovisual,R1_nucleo,alta
+262205,CBO,,Diretor de cinema,R1_nucleo,alta
+262210,CBO,,Diretor de programas de rádio,R1_nucleo,alta
+262215,CBO,,Diretor de programas de televisão,R1_nucleo,alta
+262220,CBO,,Diretor teatral,R1_nucleo,alta
+262225,CBO,,Diretor de programação,R1_nucleo,alta
+262230,CBO,,Diretor de produção,R1_nucleo,alta
+262235,CBO,,Diretor artistíco,R1_nucleo,alta
+262305,CBO,,Cenógrafo carnavalesco e festas populares,R1_nucleo,alta
+262310,CBO,,Cenógrafo de cinema,R1_nucleo,alta
+262315,CBO,,Cenógrafo de eventos,R1_nucleo,alta
+262320,CBO,,Cenógrafo de teatro,R1_nucleo,alta
+262325,CBO,,Cenógrafo de tv,R1_nucleo,alta
+262330,CBO,,Diretor de arte,R1_nucleo,alta
+262405,CBO,,Artista (artes visuais),R1_nucleo,alta
+262410,CBO,,Desenhista industrial gráfico (designer gráfico),R1_nucleo,alta
+262415,CBO,,Conservador-restaurador de bens  culturais,R1_nucleo,alta
+262420,CBO,,Desenhista industrial de produto (designer de produto),R1_nucleo,alta
+262425,CBO,,Desenhista industrial de produto de moda (designer de moda),R1_nucleo,alta
+262505,CBO,,Ator,R1_nucleo,alta
+262605,CBO,,Compositor,R1_nucleo,alta
+262610,CBO,,Músico arranjador,R1_nucleo,alta
+262615,CBO,,Músico regente,R1_nucleo,alta
+262620,CBO,,Musicólogo,R1_nucleo,alta
+262705,CBO,,Músico intérprete cantor,R1_nucleo,alta
+262710,CBO,,Músico intérprete instrumentista,R1_nucleo,alta
+262805,CBO,,Assistente de coreografia,R1_nucleo,alta
+262810,CBO,,Bailarino (exceto danças populares),R1_nucleo,alta
+262815,CBO,,Coreógrafo,R1_nucleo,alta
+262820,CBO,,Dramaturgo de dança,R1_nucleo,alta
+262825,CBO,,Ensaiador de dança,R1_nucleo,alta
+262830,CBO,,Professor de dança,R1_nucleo,alta
+262905,CBO,,Decorador de interiores de nível superior,R1_nucleo,alta
+317105,CBO,,Desenvolvedor web (técnico),R2_aplicada,média
+317110,CBO,,Desenvolvedor de sistemas de tecnologia da informação (técnico),R2_aplicada,média
+317120,CBO,,Desenvolvedor de multimídia,R2_aplicada,média
+318005,CBO,,Desenhista técnico,R3_ecossistema,baixa
+318010,CBO,,Desenhista copista,R3_ecossistema,baixa
+318015,CBO,,Desenhista detalhista,R3_ecossistema,baixa
+318105,CBO,,Desenhista técnico (arquitetura),R3_ecossistema,baixa
+318110,CBO,,Desenhista técnico (cartografia),R3_ecossistema,baixa
+318115,CBO,,Desenhista técnico (construção civil),R3_ecossistema,baixa
+318120,CBO,,Desenhista técnico (instalações hidrossanitárias),R3_ecossistema,baixa
+318405,CBO,,Desenhista técnico (artes gráficas),R3_ecossistema,baixa
+318410,CBO,,Desenhista técnico (ilustrações artísticas),R3_ecossistema,baixa
+318415,CBO,,Desenhista técnico (ilustrações técnicas),R3_ecossistema,baixa
+318420,CBO,,Desenhista técnico (indústria têxtil),R3_ecossistema,baixa
+318425,CBO,,Desenhista técnico (mobiliário),R3_ecossistema,baixa
+318430,CBO,,"Desenhista técnico de embalagens, maquetes e leiautes",R3_ecossistema,baixa
+318505,CBO,,Desenhista projetista de arquitetura,R2_aplicada,média
+318510,CBO,,Desenhista projetista de construção civil,R2_aplicada,média
+318605,CBO,,Desenhista projetista de máquinas,R2_aplicada,média
+318610,CBO,,Desenhista projetista mecânico,R2_aplicada,média
+318705,CBO,,Desenhista projetista de eletricidade,R2_aplicada,média
+318710,CBO,,Desenhista projetista eletrônico,R2_aplicada,média
+318805,CBO,,Projetista de móveis,R2_aplicada,média
+318810,CBO,,Modelista de roupas,R2_aplicada,média
+318815,CBO,,Modelista de calçados,R2_aplicada,média
+371105,CBO,,Auxiliar de biblioteca,R3_ecossistema,média
+371110,CBO,,Técnico em biblioteconomia,R3_ecossistema,média
+371205,CBO,,Colecionador de selos e moedas,R3_ecossistema,média
+371210,CBO,,Técnico em museologia,R3_ecossistema,média
+371305,CBO,,Técnico em programação visual,R3_ecossistema,média
+371310,CBO,,Técnico gráfico,R3_ecossistema,média
+372105,CBO,,Diretor de fotografia,R1_nucleo,alta
+372110,CBO,,Iluminador (televisão),R1_nucleo,alta
+372115,CBO,,Operador de câmera de televisão,R1_nucleo,alta
+373105,CBO,,Operador de mídia audiovisual,R1_nucleo,média
+373130,CBO,,Técnico de sistemas audiovisuais,R1_nucleo,média
+373135,CBO,,Operador de controle mestre,R1_nucleo,média
+373140,CBO,,Coordenador de programação,R1_nucleo,média
+373145,CBO,,Assistente de operações audiovisuais,R1_nucleo,média
+373220,CBO,,Supervisor técnico operacional de sistemas de televisão e produtoras de vídeo,R3_ecossistema,média
+373225,CBO,,Supervisor de operações (mídias audiovisuais),R3_ecossistema,média
+373230,CBO,,Supervisor técnico (mídias audiovisuais),R3_ecossistema,média
+374105,CBO,,Técnico em gravação de áudio,R1_nucleo,média
+374110,CBO,,Técnico em instalação de equipamentos de áudio,R1_nucleo,média
+374115,CBO,,Técnico em masterização de áudio,R1_nucleo,média
+374120,CBO,,Projetista de som,R1_nucleo,média
+374125,CBO,,Técnico em sonorização,R1_nucleo,média
+374130,CBO,,Técnico em mixagem de áudio,R1_nucleo,média
+374135,CBO,,Projetista de sistemas de áudio,R1_nucleo,média
+374140,CBO,,Microfonista,R1_nucleo,média
+374145,CBO,,Dj (disc jockey),R1_nucleo,média
+374150,CBO,,Sonoplasta,R1_nucleo,média
+374155,CBO,,Analista musical,R1_nucleo,média
+374205,CBO,,"Cenotécnico (cinema, vídeo, televisão, teatro e espetáculos)",R1_nucleo,média
+374210,CBO,,Maquinista de cinema e vídeo,R1_nucleo,média
+374215,CBO,,Maquinista de teatro e espetáculos,R1_nucleo,média
+374305,CBO,,Operador de projetor cinematográfico,R3_ecossistema,média
+374310,CBO,,Operador-mantenedor de projetor cinematográfico,R3_ecossistema,média
+374405,CBO,,Editor de mídia audiovisual,R1_nucleo,alta
+374410,CBO,,Finalizador de filmes,R1_nucleo,alta
+374415,CBO,,Finalizador de vídeo,R1_nucleo,alta
+374420,CBO,,Montador de filmes,R1_nucleo,alta
+374425,CBO,,Diretor de imagens (tv),R1_nucleo,alta
+375105,CBO,,Designer de interiores,R1_nucleo,alta
+375110,CBO,,Designer de vitrines,R1_nucleo,alta
+375115,CBO,,Visual merchandiser,R1_nucleo,alta
+375120,CBO,,Decorador de eventos,R1_nucleo,alta
+375125,CBO,,Produtor de moda,R1_nucleo,alta
+375130,CBO,,Profissional de organização (personal organizer),R1_nucleo,alta
+376105,CBO,,Dançarino tradicional,R1_nucleo,alta
+376110,CBO,,Dançarino popular,R1_nucleo,alta
+376205,CBO,,Acrobata,R1_nucleo,alta
+376210,CBO,,Artista aéreo,R1_nucleo,alta
+376215,CBO,,Artista de circo (outros),R1_nucleo,alta
+376220,CBO,,Contorcionista,R1_nucleo,alta
+376225,CBO,,Domador de animais (circense),R1_nucleo,alta
+376230,CBO,,Equilibrista,R1_nucleo,alta
+376235,CBO,,Mágico,R1_nucleo,alta
+376240,CBO,,Malabarista,R1_nucleo,alta
+376245,CBO,,Palhaço,R1_nucleo,alta
+376250,CBO,,Titeriteiro,R1_nucleo,alta
+376255,CBO,,Trapezista,R1_nucleo,alta
+376305,CBO,,Apresentador de eventos,R1_nucleo,média
+376310,CBO,,Apresentador de festas populares,R1_nucleo,média
+376315,CBO,,Apresentador de programas de rádio,R1_nucleo,média
+376320,CBO,,Apresentador de programas de televisão,R1_nucleo,média
+376325,CBO,,Apresentador de circo,R1_nucleo,média
+376330,CBO,,Mestre de cerimonias,R1_nucleo,média
+751005,CBO,,Engastador (jóias),R2_aplicada,média
+751010,CBO,,Joalheiro,R2_aplicada,média
+751015,CBO,,Joalheiro (reparações),R2_aplicada,média
+751020,CBO,,Lapidador (jóias),R2_aplicada,média
+751105,CBO,,Bate-folha a  máquina,R2_aplicada,média
+751110,CBO,,Fundidor (joalheria e ourivesaria),R2_aplicada,média
+751115,CBO,,Gravador (joalheria e ourivesaria),R2_aplicada,média
+751120,CBO,,Laminador de metais preciosos a  mão,R2_aplicada,média
+751125,CBO,,Ourives,R2_aplicada,média
+751130,CBO,,Trefilador (joalheria e ourivesaria),R2_aplicada,média
+766105,CBO,,Copiador de chapa,R3_ecossistema,baixa
+766115,CBO,,Gravador de matriz para flexografia (clicherista),R3_ecossistema,baixa
+766120,CBO,,Editor de texto e imagem,R3_ecossistema,baixa
+766125,CBO,,Montador de fotolito (analógico e digital),R3_ecossistema,baixa
+766130,CBO,,Gravador de matriz para rotogravura (eletromecânico e químico),R3_ecossistema,baixa
+766135,CBO,,Gravador de matriz calcográfica,R3_ecossistema,baixa
+766140,CBO,,Gravador de matriz serigráfica,R3_ecossistema,baixa
+766145,CBO,,Operador de sistemas de prova (analógico e digital),R3_ecossistema,baixa
+766150,CBO,,Operador de processo de tratamento de imagem,R3_ecossistema,baixa
+766155,CBO,,Programador visual gráfico,R3_ecossistema,baixa
+768105,CBO,,Tecelão (tear manual),R2_aplicada,baixa
+768110,CBO,,"Tecelão de tapetes, a  mão",R2_aplicada,baixa
+768115,CBO,,"Tricoteiro, à mão",R2_aplicada,baixa
+768120,CBO,,Redeiro,R2_aplicada,baixa
+768125,CBO,,Chapeleiro (chapéus de palha),R2_aplicada,baixa
+768130,CBO,,"Crocheteiro, a  mão",R2_aplicada,baixa
+768205,CBO,,"Bordador, a  mão",R2_aplicada,baixa
+768210,CBO,,Cerzidor,R2_aplicada,baixa
+768305,CBO,,Artífice do couro,R2_aplicada,baixa
+768310,CBO,,"Cortador de calçados, a  mão (exceto solas)",R2_aplicada,baixa
+768315,CBO,,"Costurador de artefatos de couro, a  mão (exceto roupas e calçados)",R2_aplicada,baixa
+768320,CBO,,Sapateiro (calçados sob medida),R2_aplicada,baixa
+768325,CBO,,Seleiro,R2_aplicada,baixa
+768705,CBO,,"Gravador, à mão (encadernação)",R3_ecossistema,baixa
+768710,CBO,,Restaurador de livros,R3_ecossistema,baixa
+791105,CBO,,Artesão bordador,R1_nucleo,alta
+791110,CBO,,Artesão ceramista,R1_nucleo,alta
+791115,CBO,,Artesão com material reciclável,R1_nucleo,alta
+791120,CBO,,Artesão confeccionador de biojóias e ecojóias,R1_nucleo,alta
+791125,CBO,,Artesão do couro,R1_nucleo,alta
+791130,CBO,,Artesão escultor,R1_nucleo,alta
+791135,CBO,,Artesão moveleiro (exceto reciclado),R1_nucleo,alta
+791140,CBO,,Artesão tecelão,R1_nucleo,alta
+791145,CBO,,Artesão trançador,R1_nucleo,alta
+791150,CBO,,Artesão crocheteiro,R1_nucleo,alta
+791155,CBO,,Artesão tricoteiro,R1_nucleo,alta
+791160,CBO,,Artesão rendeiro,R1_nucleo,alta

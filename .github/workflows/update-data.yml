@@ -1,0 +1,79 @@
+name: Atualização de dados
+
+# Mensal: fontes de periodicidade curta (SALIC, SICONFI, IPCA).
+# Anual (março): CEMPRE, população, PIB, MUNIC.
+# Manual: qualquer etapa.
+on:
+  schedule:
+    - cron: "17 6 5 * *"
+    - cron: "41 7 15 3 *"
+  workflow_dispatch:
+    inputs:
+      etapa:
+        description: "Etapa do pipeline"
+        type: choice
+        options: [mensal, anual, tudo]
+        default: mensal
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      ATLAS_IBGE_PAUSE: "4"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements*.txt
+      - run: pip install -r requirements-dev.txt
+      - name: Cache de dados brutos
+        uses: actions/cache@v4
+        with:
+          path: data/raw
+          key: raw-${{ github.run_id }}
+          restore-keys: raw-
+      - name: Definir etapa
+        id: etapa
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo "e=${{ inputs.etapa }}" >> "$GITHUB_OUTPUT";
+          elif [ "${{ github.event.schedule }}" = "41 7 15 3 *" ]; then echo "e=anual" >> "$GITHUB_OUTPUT";
+          else echo "e=mensal" >> "$GITHUB_OUTPUT"; fi
+      - name: Coleta mensal
+        if: steps.etapa.outputs.e == 'mensal'
+        run: |
+          A=$(date +%Y)
+          python -m pipeline territorio
+          python -m pipeline siconfi --anos $((A-2)) $((A-1))
+          python -m pipeline salic --anos $((A-2)) $((A-1))
+      - name: Coleta anual
+        if: steps.etapa.outputs.e != 'mensal'
+        run: python -m pipeline tudo
+      - name: Publicar agregados, validar e gerar relatórios
+        run: |
+          python -m pipeline publicar
+          python -m pipeline relatorios
+          pytest -q
+      - name: Abrir pull request com os dados atualizados
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "atlas-bot"
+          git config user.email "atlas-bot@users.noreply.github.com"
+          BR="dados/$(date +%Y-%m-%d)-${{ steps.etapa.outputs.e }}"
+          git checkout -b "$BR"
+          git add public/data public/maps public/reports data/processed data/metadata reports
+          if git diff --cached --quiet; then echo "Sem alterações"; exit 0; fi
+          git commit -m "Atualização de dados (${{ steps.etapa.outputs.e }})"
+          git push origin "$BR"
+          gh pr create --title "Atualização de dados (${{ steps.etapa.outputs.e }})" --body "Gerado pelo workflow de atualização. Revisar DATA_VALIDATION_REPORT e testes antes de mesclar."

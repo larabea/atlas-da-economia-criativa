@@ -1,0 +1,22 @@
+# Pipeline de dados do Atlas da Economia Criativa Brasileira (Python >= 3.11)
+# Versões mínimas testadas; o ambiente de desenvolvimento usou as versões indicadas em TEST_REPORT.md
+httpx>=0.27
+tenacity>=8.2
+pandas>=2.2
+polars>=1.0
+pyarrow>=15
+duckdb>=1.0
+numpy>=1.26
+scipy>=1.12
+geopandas>=1.0
+shapely>=2.0
+libpysal>=4.10
+esda>=2.5
+statsmodels>=0.14
+scikit-learn>=1.4
+topojson>=1.8
+py7zr>=0.21
+openpyxl>=3.1
+PyYAML>=6.0
+reportlab>=4.0
+matplotlib>=3.8

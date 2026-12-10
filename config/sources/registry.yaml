@@ -1,0 +1,201 @@
+# Catálogo de fontes do Atlas. "status" reflete teste real executado em 2026-12-10 neste pipeline.
+# Status possíveis: Operacional | Desatualizada | Indisponível | Aguardando publicação | Aguardando configuração | Cobertura parcial
+versao: "1.0.0"
+data_teste: "2026-12-10"
+fontes:
+  - id: ibge_cempre
+    instituicao: IBGE
+    base: Cadastro Central de Empresas (CEMPRE) — SIDRA
+    url: https://apisidra.ibge.gov.br/
+    acesso: API SIDRA (values), tabelas 9528, 9509 (série 2022–2024) e 6450, 1685 (série 2006–2021)
+    frequencia: anual
+    periodo: 2006–2021 (série encerrada) e 2022–2024
+    cobertura: Brasil, UFs e municípios × classe CNAE 2.0
+    variaveis: [unidades locais, pessoal ocupado total, pessoal assalariado, salários e outras remunerações]
+    licenca: Dados públicos IBGE (uso livre com citação da fonte)
+    limitacoes: Células municipais desidentificadas ('X'); 'pessoal ocupado' inclui sócios/proprietários; quebra de série em 2022.
+    status: Operacional
+    source_ids: [ibge_sidra, ibge_agregados]
+    perguntas: [P1, P2, P3, P4, P11]
+  - id: ibge_localidades
+    instituicao: IBGE
+    base: API de Localidades
+    url: https://servicodados.ibge.gov.br/api/v1/localidades
+    acesso: API REST
+    frequencia: sob demanda
+    periodo: divisão territorial vigente
+    cobertura: municípios, UFs, regiões, regiões geográficas imediatas e intermediárias
+    variaveis: [códigos e nomes oficiais]
+    licenca: Dados públicos IBGE
+    limitacoes: Proteção anti-robô (Cloudflare) exige pausas entre requisições.
+    status: Operacional
+    source_ids: [ibge_localidades]
+  - id: ibge_malhas
+    instituicao: IBGE
+    base: API de Malhas Geográficas v3
+    url: https://servicodados.ibge.gov.br/api/v3/malhas
+    acesso: API REST (GeoJSON, qualidade mínima)
+    frequencia: sob demanda
+    periodo: malha vigente
+    cobertura: municípios e UFs
+    variaveis: [geometrias]
+    licenca: Dados públicos IBGE
+    limitacoes: Simplificação para web (qualidade mínima + toposimplify).
+    status: Operacional
+    source_ids: [ibge_malhas]
+  - id: ibge_populacao_pib
+    instituicao: IBGE
+    base: Censo 2022 (4709), Estimativas de População (6579), PIB dos Municípios (5938)
+    url: https://apisidra.ibge.gov.br/
+    acesso: API SIDRA
+    frequencia: anual
+    periodo: população 2021, 2022, 2024, 2025; PIB 2021–2023
+    cobertura: municípios
+    variaveis: [população residente, PIB a preços correntes]
+    licenca: Dados públicos IBGE
+    limitacoes: PIB municipal com defasagem de ~2 anos.
+    status: Operacional
+    source_ids: [ibge_sidra]
+  - id: ibge_cnae
+    instituicao: IBGE/CONCLA
+    base: API CNAE 2.0
+    url: https://servicodados.ibge.gov.br/api/v2/cnae
+    acesso: API REST
+    frequencia: conforme revisões
+    periodo: CNAE 2.0 (subclasses 2.3)
+    cobertura: classes e subclasses
+    variaveis: [códigos, descrições, hierarquia]
+    licenca: Dados públicos IBGE
+    limitacoes: Site concla.ibge.gov.br retornou 403 ao robô; API de serviço de dados funcionou.
+    status: Operacional
+    source_ids: [ibge_cnae]
+  - id: ibge_munic
+    instituicao: IBGE
+    base: MUNIC 2021 — bloco Cultura (microdados xlsx)
+    url: https://ftp.ibge.gov.br/Perfil_Municipios/2021/Base_de_Dados/
+    acesso: download de arquivo (HTTPS)
+    frequencia: irregular por tema
+    periodo: 2021
+    cobertura: 5.570 municípios
+    variaveis: [órgão gestor, conselho, fundo, plano, legislação de patrimônio, conferência]
+    licenca: Dados públicos IBGE
+    limitacoes: Quesitos de cultura não são anuais; autodeclaração das prefeituras.
+    status: Operacional
+    source_ids: [ibge_munic]
+  - id: mte_cbo
+    instituicao: MTE
+    base: Classificação Brasileira de Ocupações (CBO 2002)
+    url: https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/cbo/servicos/downloads
+    acesso: download CSV
+    frequencia: atualizações pontuais
+    periodo: versão vigente
+    cobertura: 2.694 ocupações, 626 famílias
+    variaveis: [códigos e títulos]
+    licenca: Dados públicos
+    limitacoes: —
+    status: Operacional
+    source_ids: [mte_cbo]
+  - id: mte_rais
+    instituicao: MTE/PDET
+    base: RAIS Vínculos (microdados)
+    url: ftp://ftp.mtps.gov.br/pdet/microdados/RAIS/
+    acesso: FTP (sem API REST)
+    frequencia: anual
+    periodo: 1985–2025 (séries não comparáveis antes/depois de 2022)
+    cobertura: vínculos formais, municípios × CNAE subclasse × CBO
+    variaveis: [vínculo ativo, CNAE, CBO, remuneração, escolaridade, sexo, raça/cor, idade, horas, tipo de vínculo]
+    licenca: Dados públicos não identificados
+    limitacoes: Distribuição apenas por FTP; não acessível no ambiente de construção (proxy HTTPS). Conector implementado e testado com dados sintéticos; execução real é local.
+    status: Aguardando configuração
+    source_ids: [mte_rais]
+  - id: mte_caged
+    instituicao: MTE/PDET
+    base: Novo CAGED (microdados)
+    url: ftp://ftp.mtps.gov.br/pdet/microdados/NOVO%20CAGED/
+    acesso: FTP
+    frequencia: mensal
+    periodo: 2020–presente
+    cobertura: movimentações (admissões, desligamentos), CNAE, CBO, município
+    variaveis: [saldo, salário, CNAE, CBO, município]
+    licenca: Dados públicos não identificados
+    limitacoes: Idem RAIS. Arquivos MOV/FOR/EXC exigem reconciliação.
+    status: Aguardando configuração
+    source_ids: [mte_caged]
+  - id: siconfi
+    instituicao: Tesouro Nacional
+    base: SICONFI — DCA Anexo I-E (despesa por função)
+    url: https://apidatalake.tesouro.gov.br/docs/siconfi/
+    acesso: API REST
+    frequencia: anual
+    periodo: 2022–2024
+    cobertura: municípios declarantes
+    variaveis: [despesa empenhada, liquidada e paga por função; total exceto intraorçamentária]
+    licenca: Dados abertos (Lei de Acesso à Informação)
+    limitacoes: Municípios inadimplentes não aparecem; classificação funcional autodeclarada.
+    status: Operacional
+    source_ids: [siconfi]
+  - id: salic
+    instituicao: Ministério da Cultura
+    base: SALIC — projetos da Lei Federal de Incentivo à Cultura
+    url: https://api.salic.cultura.gov.br/api/v1/projetos
+    acesso: API REST (paginação por offset)
+    frequencia: contínua
+    periodo: coortes 2020–2023 nesta versão
+    cobertura: "projetos (proponente: UF e município)"
+    variaveis: [valor solicitado, aprovado, captado; segmento; área; local de realização]
+    licenca: Dados abertos
+    limitacoes: Município do proponente vinculado por nome (taxa de vínculo publicada); coortes recentes em captação.
+    status: Cobertura parcial
+    source_ids: [salic]
+  - id: bcb_sgs
+    instituicao: Banco Central do Brasil
+    base: SGS — série 433 (IPCA, variação mensal)
+    url: https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json
+    acesso: API REST
+    frequencia: mensal
+    periodo: 2000–presente
+    cobertura: Brasil
+    variaveis: [IPCA]
+    licenca: Dados abertos
+    limitacoes: Deflator nacional aplicado a valores municipais.
+    status: Operacional
+    source_ids: [bcb_sgs]
+  - id: comexstat
+    instituicao: MDIC
+    base: Comex Stat
+    url: https://api-comexstat.mdic.gov.br/
+    acesso: API REST
+    frequencia: mensal
+    periodo: —
+    cobertura: exportações por NCM/SH e município
+    variaveis: [FOB, quantidade, país]
+    licenca: Dados abertos
+    limitacoes: Endpoint respondeu (HTTP 200). Integração adiada até validar correspondência NCM/SH com a lista de bens criativos da UNCTAD; não se usam listas não verificadas.
+    status: Aguardando configuração
+    source_ids: []
+  - id: inep
+    instituicao: INEP
+    base: Censo da Educação Superior
+    url: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos
+    acesso: download
+    frequencia: anual
+    periodo: —
+    cobertura: cursos, concluintes
+    variaveis: [concluintes por curso e município]
+    licenca: Dados abertos
+    limitacoes: Host de download (download.inep.gov.br) não respondeu no teste; IDFT depende também do Novo CAGED.
+    status: Indisponível
+    source_ids: []
+  - id: outras
+    instituicao: INPI, ANCINE, IPHAN, ANATEL, BNDES, Transferegov, Portal da Transparência, PNAD Contínua, POF, SIIC
+    base: diversas
+    url: —
+    acesso: —
+    frequencia: —
+    periodo: —
+    cobertura: —
+    variaveis: []
+    licenca: —
+    limitacoes: Não integradas nesta versão; nenhuma afirmação do Atlas depende delas. Ver KNOWN_LIMITATIONS.md.
+    status: Aguardando configuração
+    source_ids: []
