@@ -4,6 +4,8 @@
 
 Plataforma aberta de pesquisa aplicada sobre a localização, a especialização, o dinamismo e as condições institucionais e de financiamento da economia criativa no Brasil, com módulo dedicado ao estado do Rio de Janeiro. Todos os números exibidos vêm de registros públicos oficiais processados por um pipeline reprodutível. Quando um dado não existe para um recorte, a plataforma informa: *Dado indisponível para este recorte territorial ou período.*
 
+**Acesse:** https://larabea.github.io/atlas-da-economia-criativa/
+
 Autoria: **Lara Beatriz de Carvalho Silva**. Licença do código: MIT. Os dados seguem as condições de uso das fontes oficiais (ver `docs/sources/`).
 
 ![Visão geral da plataforma: mapa municipal do quociente locacional de estabelecimentos criativos](docs/img/visao-geral.png)
@@ -40,8 +42,8 @@ Pré-requisitos gratuitos: [Python 3.11 ou superior](https://www.python.org/down
 # 1. Obter o código
 #    Opção A: descompacte atlas-da-economia-criativa.zip e entre na pasta
 cd atlas-da-economia-criativa
-#    Opção B (depois que o repositório existir no GitHub):
-#    git clone https://github.com/<seu-usuario>/atlas-da-economia-criativa.git
+#    Opção B: clonar o repositório
+#    git clone https://github.com/larabea/atlas-da-economia-criativa.git
 #    cd atlas-da-economia-criativa
 
 # 2. Abrir a plataforma com os dados já publicados (public/data)
@@ -92,7 +94,9 @@ Resultados da última execução em `TEST_REPORT.md`.
 3. O workflow `.github/workflows/deploy.yml` publica o site a cada envio para `main`, ajustando o caminho base ao nome do repositório.
 4. Para que a atualização automática de dados abra *pull requests*, habilite em *Settings → Actions → General* as opções *Read and write permissions* e *Allow GitHub Actions to create and approve pull requests*.
 
-O endereço ficará no formato `https://<seu-usuario>.github.io/atlas-da-economia-criativa/`. Nenhum endereço é informado aqui porque o site ainda não foi publicado. Passo a passo completo em `DEPLOYMENT_GUIDE.md`.
+Site publicado: https://larabea.github.io/atlas-da-economia-criativa/
+
+Passo a passo completo em `DEPLOYMENT_GUIDE.md`.
 
 ## Estrutura do repositório
 
@@ -152,7 +156,7 @@ A plataforma não tem login, não coleta dados de visitantes e publica apenas da
 
 Ver `CITATION.cff`. Formato ABNT:
 
-SILVA, Lara Beatriz de Carvalho. **Atlas da Economia Criativa Brasileira**: inteligência econômica, territorial, produtiva e institucional. Versão 1.0.0. [*S. l.*]: [*s. n.*], 2026. Software e base de dados.
+SILVA, Lara Beatriz de Carvalho. **Atlas da Economia Criativa Brasileira**: inteligência econômica, territorial, produtiva e institucional. Versão 1.0.0. [*S. l.*]: [*s. n.*], 2026. Software e base de dados. Disponível em: https://larabea.github.io/atlas-da-economia-criativa/. Acesso em: 10 dez. 2026.
 
 ## Referências principais
 
