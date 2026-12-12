@@ -1,138 +1,198 @@
+<div align="center">
+
 # Atlas da Economia Criativa Brasileira
 
-**Inteligência Econômica, Territorial, Produtiva e Institucional**
+**Inteligência econômica, territorial, produtiva e institucional sobre a economia criativa nos 5.570 municípios do Brasil**
 
-Plataforma aberta de pesquisa aplicada sobre a localização, a especialização, o dinamismo e as condições institucionais e de financiamento da economia criativa no Brasil, com módulo dedicado ao estado do Rio de Janeiro. Todos os números exibidos vêm de registros públicos oficiais processados por um pipeline reprodutível. Quando um dado não existe para um recorte, a plataforma informa: *Dado indisponível para este recorte territorial ou período.*
+[![Site](https://img.shields.io/badge/site-larabea.github.io-79B7A3?style=flat-square)](https://larabea.github.io/atlas-da-economia-criativa/)
+[![Publicação](https://github.com/larabea/atlas-da-economia-criativa/actions/workflows/deploy.yml/badge.svg)](https://github.com/larabea/atlas-da-economia-criativa/actions/workflows/deploy.yml)
+[![Validação](https://github.com/larabea/atlas-da-economia-criativa/actions/workflows/ci.yml/badge.svg)](https://github.com/larabea/atlas-da-economia-criativa/actions/workflows/ci.yml)
+[![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-6B91BF?style=flat-square)](LICENSE)
 
-**Acesse:** https://larabea.github.io/atlas-da-economia-criativa/
+### [Acessar a plataforma →](https://larabea.github.io/atlas-da-economia-criativa/)
 
-Autoria: **Lara Beatriz de Carvalho Silva**. Licença do código: MIT. Os dados seguem as condições de uso das fontes oficiais (ver `docs/sources/`).
+![Página inicial do Atlas: mapa municipal do quociente locacional de estabelecimentos criativos](docs/img/visao-geral.png)
 
-![Visão geral da plataforma: mapa municipal do quociente locacional de estabelecimentos criativos](docs/img/visao-geral.png)
+</div>
 
-## O que a plataforma oferece
+## Sobre
 
-- **18 páginas**: visão geral, atlas territorial, estrutura produtiva, trabalho e talentos, criatividade na indústria, dinâmicas territoriais, economia criativa fluminense, governança e instituições, financiamento, inovação e internacionalização, consumo e circulação, dinamismo e resiliência, laboratório de pesquisa, indicadores do Atlas, central de relatórios, biblioteca de dados, metodologia e sobre o projeto. Além delas, há uma ficha para cada um dos 5.570 municípios.
-- **Classificação COAOC v1.0**: 46 classes CNAE 2.0 e 275 ocupações CBO 2002, organizadas em três universos aninhados (núcleo; núcleo + criatividade aplicada; ecossistema ampliado) e em um modo de comparação com a literatura. Todos os códigos foram validados contra as listas oficiais do IBGE e do MTE.
-- **Indicadores**: tradicionais (quociente locacional, shift-share, HHI, Gini, Theil, Moran/LISA, VCR) e propostos pelo Atlas, cada um com ficha metodológica completa em `config/indicators/registry.yaml`.
-- **Medidas de estabelecimentos**: o IBGE oculta por sigilo o pessoal ocupado em parte das combinações município × atividade, mas nunca o número de estabelecimentos. Por isso o Atlas publica também QL, diversificação e dinamismo calculados sobre estabelecimentos, com cobertura de todos os municípios.
-- **Hipóteses H1 a H10** com testes reproduzíveis. As que dependem de dados não integrados aparecem como bloqueadas, com o motivo.
-- **Exportações e relatórios**: cada gráfico, tabela e mapa pode ser baixado em CSV, XLSX, JSON, PNG e SVG. Há relatórios personalizados, que o navegador imprime em PDF, e dois relatórios gerados pelo pipeline: o relatório técnico inaugural e o relatório de validação dos indicadores.
+O Atlas é uma plataforma aberta de pesquisa que responde a uma pergunta: **onde a economia criativa se concentra no Brasil, e em que condições ela se desenvolve?**
 
-## Situação dos dados nesta versão
+Ele cruza registros públicos oficiais do IBGE, do Tesouro Nacional e do Ministério da Cultura para mostrar, em cada município, quanto há de atividade criativa, se ela está crescendo, se há instituições de cultura e quanto dinheiro público chega ao setor. Há um módulo dedicado ao estado do Rio de Janeiro.
 
-| Fonte | Situação | Período publicado |
+**Todos os números vêm de dados reais**, processados por um pipeline aberto e reprodutível. Nada é estimado sem método declarado, e nenhum dado ausente vira zero: quando falta informação, a plataforma diz *"Dado indisponível para este recorte territorial ou período."*
+
+Autoria: **Lara Beatriz de Carvalho Silva**.
+
+## Destaques dos dados
+
+Resultados calculados pela plataforma (CEMPRE/IBGE, núcleo criativo + criatividade aplicada):
+
+| | |
+|---|---|
+| **1,44 milhão** de pessoas ocupadas em atividades criativas em 2024 | **2,1%** do pessoal ocupado em empresas formais do país |
+| **+12,6%** de crescimento entre 2022 e 2024 | contra +8,4% do total de ocupados |
+| **102 municípios** especializados com massa crítica | **46** deles com menos de 100 mil habitantes |
+| **111 aglomerações** de alta especialização (clusters Alto-Alto) | autocorrelação espacial significativa em todo o território |
+| **59%** da captação da Lei de Incentivo vai para SP e RJ | que concentram 50% do emprego criativo |
+| **R$ 15,3 bilhões** em despesa municipal com cultura em 2024 | 5.551 prefeituras declarantes (SICONFI) |
+
+A metodologia de cada número está no site, em *Metodologia* e *Indicadores do Atlas*.
+
+## O que você encontra na plataforma
+
+| Área | Páginas |
+|---|---|
+| **Panorama** | Visão geral · Atlas territorial com mapa dos 5.570 municípios · Ficha de cada município |
+| **Análises** | Estrutura produtiva · Trabalho e talentos · Criatividade na indústria · Dinâmicas territoriais · Economia criativa fluminense · Governança e instituições · Financiamento · Inovação e internacionalização · Consumo e circulação · Dinamismo e resiliência |
+| **Pesquisa e método** | Laboratório de pesquisa (hipóteses H1–H10 e tipologia de municípios) · Indicadores do Atlas · Central de relatórios · Biblioteca de dados · Metodologia |
+| **Projeto** | Sobre o projeto |
+
+**Recursos em todas as páginas**
+
+- **Mapas interativos** dos municípios, com busca, filtros e destaque por estado.
+- **Proveniência em cada gráfico:** fonte, período, unidade, universo e selo indicando se o indicador é consolidado na literatura, adaptado ou proposto pelo Atlas.
+- **Download de cada gráfico, tabela e mapa** em CSV, XLSX, JSON, PNG ou SVG.
+- **Links compartilháveis:** os filtros escolhidos ficam no endereço da página.
+- **Relatórios personalizados** (panorama nacional, estado, município, Rio de Janeiro e temas), prontos para imprimir em PDF, além do relatório técnico inaugural e do relatório de validação.
+- **Português e inglês** na interface; funciona no computador, no tablet e no celular.
+
+## Como o Atlas mede a economia criativa
+
+**Classificação própria, a COAOC v1.0.** São 46 atividades econômicas (CNAE 2.0) e 275 ocupações (CBO 2002), organizadas em três universos que cabem um dentro do outro:
+
+| Universo | Conteúdo |
+|---|---|
+| **R1 · Núcleo criativo** | atividades em que a criação é o produto: artes cênicas e criação artística, museus e bibliotecas, cinema, música, rádio e TV, edição de livros, jornais e revistas, design, fotografia, arquitetura e agências de publicidade (22 atividades) |
+| **R2 · Núcleo + criatividade aplicada** | soma desenvolvimento de software, portais e conteúdo digital, demais serviços de publicidade, joalheria e bijuteria e outras edições (32 atividades) |
+| **R3 · Ecossistema ampliado** | soma distribuição e exibição de cinema, impressão e reprodução, instrumentos musicais, comércio de livros e discos, ensino de arte e cultura e associações culturais (42 atividades) |
+| **LIT · Comparação com a literatura** | delimitação ampliada, usada só para comparar com outros estudos |
+
+Todos os códigos foram conferidos com as listas oficiais do IBGE e do Ministério do Trabalho.
+
+**Indicadores**
+
+- **Consolidados na literatura:** quociente locacional, shift-share, HHI, Gini, Theil, I de Moran e LISA, vantagem comparativa revelada.
+- **Adaptados:** diversificação setorial criativa (IDSC), concentração territorial (ICCT), distância de forma territorial (IDFT).
+- **Propostos pelo Atlas:** dinamismo relativo (IDRC), persistência da especialização (IPEC), recuperação após choque (IRCC), capacidades institucionais (ICIC), esforço fiscal cultural (IEFC), captação de financiamento (IACF), sensibilidade à delimitação (ISMC), além de ITCI, IICC, IREC e IVOC, que aguardam a RAIS.
+
+Cada indicador tem ficha completa (fórmula, fonte, limitações, referências) em `config/indicators/registry.yaml`.
+
+**Sigilo estatístico tratado com transparência.** O IBGE oculta o número de pessoas ocupadas quando há poucas empresas em uma atividade, o que afeta cerca de 13% das combinações município × atividade. O número de estabelecimentos nunca é ocultado. Por isso o Atlas publica também medidas calculadas sobre estabelecimentos, que cobrem todos os municípios, e indica nos gráficos quando um valor é limite inferior.
+
+## Dados
+
+| Fonte | O que traz | Período |
 |---|---|---|
-| IBGE/CEMPRE (SIDRA 9528, 9509, 6450, 1685) | Integrada | 2006–2021 (série A) e 2022–2024 (série B), nunca encadeadas |
-| IBGE/MUNIC 2021 (cultura) | Integrada | 2021 |
-| Tesouro Nacional/SICONFI (DCA Anexo I-E) | Integrada | 2022–2024 |
-| MinC/SALIC (API pública) | Integrada, cobertura parcial | coortes 2020–2023 |
-| IBGE (população, PIB municipal, malhas) e BCB/SGS 433 (IPCA) | Integradas | ver `public/data/meta.json` |
-| MTE/RAIS | Código pronto e testado; **aguardando execução local** | microdados distribuídos apenas por FTP, inacessível no ambiente em que esta versão foi construída |
-| MTE/Novo CAGED | Listagem de arquivos e painel do IVOC implementados; **processamento pendente** | idem |
-| Comex Stat, INPI, INEP, ANCINE, POF, PNAD | Não integradas | ver `KNOWN_LIMITATIONS.md` |
+| IBGE · CEMPRE | pessoal ocupado, estabelecimentos e salários por atividade e município | 2006–2021 e 2022–2024 (séries nunca emendadas) |
+| IBGE · MUNIC | órgão gestor, conselho, fundo e plano municipal de cultura | 2021 |
+| Tesouro Nacional · SICONFI | despesa municipal na função Cultura | 2022–2024 |
+| Ministério da Cultura · SALIC | projetos da Lei de Incentivo, valores aprovados e captados | coortes 2020–2023 |
+| IBGE · População, PIB e malhas | denominadores e mapas | anos mais recentes disponíveis |
+| Banco Central · IPCA | correção dos valores para preços de 2025 | série mensal |
 
-Detalhes em `IMPLEMENTATION_STATUS.md`, `DATA_VALIDATION_REPORT.md` e `KNOWN_LIMITATIONS.md`.
+**Próximas integrações:** RAIS e Novo CAGED (ocupações criativas, criativos na indústria, remuneração e rotatividade). O código já está pronto e testado; os microdados são distribuídos por FTP e devem ser processados localmente (`DEPLOYMENT_GUIDE.md`). Comex Stat, INPI, INEP e ANCINE estão no planejamento. Detalhes em `IMPLEMENTATION_STATUS.md` e `KNOWN_LIMITATIONS.md`.
 
-## Como executar no computador (Windows, PowerShell)
+## Qualidade e reprodutibilidade
 
-Pré-requisitos gratuitos: [Python 3.11 ou superior](https://www.python.org/downloads/), [Node.js 20 ou superior](https://nodejs.org/), [Git](https://git-scm.com/) e [VS Code](https://code.visualstudio.com/).
+- **Pipeline aberto** em Python, em camadas (bruto → intermediário → final), com registro de cada arquivo baixado e hash SHA-256 (`data/metadata/`).
+- **Testes automatizados:** 52 testes em Python (fórmulas estatísticas, integração e qualidade dos dados publicados), 13 testes da interface e 144 testes ponta a ponta em 6 tamanhos de tela. Resultados em `TEST_REPORT.md`.
+- **Validação dos dados e dos indicadores:** somas municipais conferidas com os totais nacionais, robustez a limiares e a matrizes espaciais, sensibilidade à classificação. Ver `DATA_VALIDATION_REPORT.md` e `INDICATOR_VALIDATION_REPORT.md`.
+- **Acessibilidade:** nota 100 no Lighthouse nas páginas medidas; navegação completa por teclado.
+- **Atualização automática:** GitHub Actions valida o código a cada envio, publica o site e propõe atualizações mensais e anuais dos dados.
+
+## Executar no seu computador
+
+Pré-requisitos gratuitos: [Python 3.11+](https://www.python.org/downloads/), [Node.js 20+](https://nodejs.org/), [Git](https://git-scm.com/) e, de preferência, [VS Code](https://code.visualstudio.com/).
+
+**Só a plataforma** (com os dados já publicados):
 
 ```powershell
-# 1. Obter o código
-#    Opção A: descompacte atlas-da-economia-criativa.zip e entre na pasta
+git clone https://github.com/larabea/atlas-da-economia-criativa.git
 cd atlas-da-economia-criativa
-#    Opção B: clonar o repositório
-#    git clone https://github.com/larabea/atlas-da-economia-criativa.git
-#    cd atlas-da-economia-criativa
-
-# 2. Abrir a plataforma com os dados já publicados (public/data)
 npm ci
 npm run dev
-# abra o endereço exibido no terminal, em geral http://localhost:5173/atlas-da-economia-criativa/
+```
 
-# 3. (Opcional) Reproduzir o pipeline de dados a partir das fontes oficiais
+Abra o endereço exibido no terminal (em geral `http://localhost:5173/atlas-da-economia-criativa/`).
+
+**Reproduzir os dados a partir das fontes oficiais:**
+
+```powershell
 py -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements-dev.txt
-python -m pipeline tudo        # coleta (várias horas: respeita pausas entre requisições)
-python -m pipeline publicar    # recalcula os indicadores e publica public/data
-python -m pipeline relatorios  # gera os PDFs em reports/ e public/reports/
-pytest                         # testes estatísticos, unitários, de integração e de qualidade dos dados
+python -m pipeline tudo         # coleta; leva algumas horas porque respeita pausas entre requisições
+python -m pipeline publicar     # recalcula os indicadores e atualiza public/data
+python -m pipeline relatorios   # gera os PDFs dos relatórios
+pytest                          # roda os testes
 ```
 
-Se o PowerShell bloquear a ativação do ambiente virtual, execute uma vez `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`.
-
-Em Linux ou macOS, troque `py` por `python3` e a ativação por `source .venv/bin/activate`.
-
-### Processar a RAIS localmente
+**Processar a RAIS** (exige rede que permita FTP):
 
 ```powershell
-python -m pipeline rais --anos 2023   # baixa por FTP, agrega em blocos e descarta os microdados
-python -m pipeline publicar           # publica Trident, ITCI e IICC na página Criatividade na indústria
+python -m pipeline rais --anos 2023
+python -m pipeline publicar
 ```
 
-Requisitos de disco, tempo estimado e verificação estão no `DEPLOYMENT_GUIDE.md`. Para o Novo CAGED, `python -m pipeline caged --inicio 202401` lista os arquivos da competência; a reconciliação das movimentações está descrita em `docs/sources/novo-caged.md`.
+No Linux ou macOS, use `python3` no lugar de `py` e `source .venv/bin/activate` para ativar o ambiente. Se o PowerShell bloquear a ativação, rode uma vez `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`.
 
-## Comandos de desenvolvimento
+<details>
+<summary>Comandos de desenvolvimento</summary>
 
 | Comando | Função |
 |---|---|
 | `npm run dev` | servidor de desenvolvimento |
 | `npm run build` | build de produção em `dist/` |
-| `npm run lint` / `npm run typecheck` | ESLint e verificação de tipos do TypeScript |
-| `npm test` | testes unitários da interface (Vitest) |
-| `npm run test:e2e` | testes ponta a ponta (Playwright, 6 resoluções; exige `npx playwright install chromium` na primeira vez) |
+| `npm run lint` · `npm run typecheck` | ESLint e TypeScript |
+| `npm test` | testes da interface (Vitest) |
+| `npm run test:e2e` | testes ponta a ponta (Playwright; na primeira vez, `npx playwright install chromium`) |
 | `pytest` | testes Python |
 
-Resultados da última execução em `TEST_REPORT.md`.
+</details>
 
-## Publicação gratuita no GitHub Pages
-
-1. Crie um repositório público chamado `atlas-da-economia-criativa` e envie o código para a branch `main`.
-2. Em *Settings → Pages*, escolha *Source: GitHub Actions*.
-3. O workflow `.github/workflows/deploy.yml` publica o site a cada envio para `main`, ajustando o caminho base ao nome do repositório.
-4. Para que a atualização automática de dados abra *pull requests*, habilite em *Settings → Actions → General* as opções *Read and write permissions* e *Allow GitHub Actions to create and approve pull requests*.
-
-Site publicado: https://larabea.github.io/atlas-da-economia-criativa/
-
-Passo a passo completo em `DEPLOYMENT_GUIDE.md`.
-
-## Estrutura do repositório
+<details>
+<summary>Estrutura do repositório</summary>
 
 ```
-pipeline/        coleta (connectors, ingestion), transformação, indicadores, análise espacial, publicação e relatórios
-config/          taxonomias COAOC, registro de indicadores e registro de fontes
-src/             aplicação React + TypeScript (páginas, componentes, mapas, gráficos)
-public/data/     dados agregados publicados (JSON) consumidos pela interface
-public/maps/     malhas municipais e estaduais simplificadas (TopoJSON)
-data/processed/  camada gold (Parquet)
-data/metadata/   registro de coletas e manifesto com hashes SHA-256
-docs/            metodologia, matriz de interlocução, revisão de literatura, fontes, arquitetura, dicionário de dados
-research/        hipóteses
-tests/           statistical, unit, integration, data-quality, e2e
-reports/         relatório técnico inaugural e relatório de validação (PDF)
+pipeline/        coleta, transformação, indicadores, análise espacial, publicação e relatórios
+config/          classificação COAOC, registro de indicadores e de fontes
+src/             aplicação React + TypeScript (páginas, mapas, gráficos)
+public/data/     dados publicados consumidos pela plataforma
+public/maps/     malhas municipais e estaduais
+data/processed/  tabelas finais (Parquet)
+data/metadata/   registro de coletas com hashes
+docs/            metodologia, literatura, fontes, arquitetura, dicionário de dados
+research/        hipóteses de pesquisa
+tests/           testes estatísticos, unitários, de integração, de dados e ponta a ponta
+reports/         relatórios em PDF
 ```
 
-`data/raw` e `data/interim` não são versionados (cerca de 2,5 GB); o pipeline os reconstrói.
+Os dados brutos (`data/raw`, `data/interim`, cerca de 2,5 GB) não ficam no repositório; o pipeline os reconstrói.
 
-## Documentação
+</details>
+
+<details>
+<summary>Documentação completa</summary>
 
 | Documento | Conteúdo |
 |---|---|
-| `IMPLEMENTATION_STATUS.md` | o que está concluído, pendente ou não implementado |
-| `DATA_VALIDATION_REPORT.md` | verificações de consistência e cobertura dos dados |
-| `INDICATOR_VALIDATION_REPORT.md` | robustez, sensibilidade e situação das hipóteses |
-| `METHODOLOGICAL_PROVENANCE.md` | origem de cada método e decisões operacionais |
-| `TEST_REPORT.md` | testes executados e resultados |
-| `KNOWN_LIMITATIONS.md` | limitações de dados, método e interface |
+| `IMPLEMENTATION_STATUS.md` | o que está pronto e o que está pendente |
+| `DATA_VALIDATION_REPORT.md` | consistência e cobertura dos dados |
+| `INDICATOR_VALIDATION_REPORT.md` | validação dos indicadores e resultado das hipóteses |
+| `METHODOLOGICAL_PROVENANCE.md` | origem de cada método e decisões tomadas |
+| `KNOWN_LIMITATIONS.md` | limitações conhecidas |
+| `TEST_REPORT.md` | testes executados |
 | `DEPLOYMENT_GUIDE.md` | publicação, RAIS local e atualização dos dados |
-| `docs/research-gap-matrix.md` | matriz de interlocução com os estudos de referência, com páginas |
+| `docs/research-gap-matrix.md` | diálogo com os estudos de referência, com páginas |
 | `docs/data-dictionary/` | dicionário dos dados publicados |
 
-## Interlocução científica e independência
+</details>
 
-O Atlas dialoga com quatro estudos, usados como referências e interlocutores, não como fonte de dados nem como objeto de reprodução:
+## Diálogo científico e independência
+
+O Atlas dialoga com quatro estudos, tratados como referências e interlocutores, e não como fonte de dados nem objeto de reprodução:
 
 FIRJAN. **Mapeamento da Indústria Criativa no Brasil**. Rio de Janeiro: Firjan, 2025.
 
@@ -142,42 +202,21 @@ FIRJAN SENAI SESI. **Economia criativa**: conceitos, debates e perspectivas. Rel
 
 RAMALHO, P. V. L.; FIGUEIREDO, J. L. de. Análise da distribuição espacial da economia criativa no Brasil. **Geosul**, Florianópolis, v. 41, n. 97, p. 31-56, 2026.
 
-O Atlas é um projeto independente. Não foi financiado, encomendado, aprovado nem validado pela Firjan ou por qualquer outra instituição citada, e não usa marcas de terceiros. A COAOC é uma proposta do Atlas e não reproduz a classificação de nenhum desses estudos. As contribuições estão classificadas em consolidadas na literatura, adaptadas e propostas pelo Atlas em `docs/original-contributions.md`.
+O Atlas é um projeto independente: não foi financiado, encomendado, aprovado nem validado pela Firjan ou por qualquer outra instituição citada, e não usa marcas de terceiros. A COAOC e os indicadores propostos são do Atlas; o que vem de outros autores está citado com página em `METHODOLOGICAL_PROVENANCE.md` e `docs/original-contributions.md`.
 
 ## Uso de inteligência artificial
 
-O código, o pipeline e a documentação foram desenvolvidos com assistência de ferramentas de inteligência artificial (Claude, da Anthropic), sob direção da autora, que é responsável pelas decisões de pesquisa e pelo conteúdo publicado. Nenhum número da plataforma foi gerado por IA: todos são calculados pelo pipeline a partir das fontes oficiais, e cada etapa pode ser reproduzida e auditada. Os textos analíticos automáticos da interface vêm de regras determinísticas (`src/utils/insights.ts`), sem modelo de linguagem.
+O código, o pipeline e a documentação foram desenvolvidos com assistência de inteligência artificial (Claude, da Anthropic), sob direção da autora, que é responsável pelas decisões de pesquisa e pelo conteúdo publicado. **Nenhum número foi gerado por IA:** todos são calculados pelo pipeline a partir das fontes oficiais. Os textos analíticos automáticos da plataforma seguem regras fixas (`src/utils/insights.ts`), sem modelo de linguagem.
 
-## Privacidade e segurança
+## Privacidade
 
-A plataforma não tem login, não coleta dados de visitantes e publica apenas dados agregados. Nenhuma credencial é necessária. CPF, CNPJ e dados de proponentes não são armazenados. Detalhes em `SECURITY.md`.
+Sem login, sem coleta de dados de visitantes, sem credenciais. A plataforma publica apenas dados agregados; CPF, CNPJ e dados de proponentes não são armazenados. Ver `SECURITY.md`.
 
 ## Como citar
 
-Ver `CITATION.cff`. Formato ABNT:
+SILVA, Lara Beatriz de Carvalho. **Atlas da Economia Criativa Brasileira**: inteligência econômica, territorial, produtiva e institucional. Versão 1.0.0. [*S. l.*]: [*s. n.*], 2026. Software e base de dados. Disponível em: https://larabea.github.io/atlas-da-economia-criativa/. Acesso em: 12 dez. 2026.
 
-SILVA, Lara Beatriz de Carvalho. **Atlas da Economia Criativa Brasileira**: inteligência econômica, territorial, produtiva e institucional. Versão 1.0.0. [*S. l.*]: [*s. n.*], 2026. Software e base de dados. Disponível em: https://larabea.github.io/atlas-da-economia-criativa/. Acesso em: 10 dez. 2026.
-
-## Referências principais
-
-ANSELIN, L. Local indicators of spatial association: LISA. **Geographical Analysis**, v. 27, n. 2, p. 93-115, 1995.
-
-BENJAMINI, Y.; HOCHBERG, Y. Controlling the false discovery rate: a practical and powerful approach to multiple testing. **Journal of the Royal Statistical Society**: Series B, v. 57, n. 1, p. 289-300, 1995.
-
-DUNN, E. S. A statistical and analytical technique for regional analysis. **Papers of the Regional Science Association**, v. 6, p. 97-112, 1960.
-
-HIGGS, P.; CUNNINGHAM, S.; BAKHSHI, H. **Beyond the creative industries**: mapping the creative economy in the United Kingdom. London: NESTA, 2008.
-
-ISARD, W. **Methods of regional analysis**: an introduction to regional science. Cambridge: MIT Press, 1960.
-
-MARKUSEN, A. et al. Defining the creative economy: industry and occupational approaches. **Economic Development Quarterly**, v. 22, n. 1, p. 24-45, 2008.
-
-MORAN, P. A. P. Notes on continuous stochastic phenomena. **Biometrika**, v. 37, p. 17-23, 1950.
-
-OECD; EUROPEAN UNION; JOINT RESEARCH CENTRE. **Handbook on constructing composite indicators**: methodology and user guide. Paris: OECD Publishing, 2008.
-
-Lista completa em `docs/references.bib`.
-
+Metadados de citação em `CITATION.cff`.
 ## Licença
 
-Código sob licença MIT (`LICENSE`). Contribuições: ver `CONTRIBUTING.md`.
+Código sob licença [MIT](LICENSE). Os dados seguem as condições de uso das fontes oficiais (`docs/sources/`). Contribuições são bem-vindas: veja `CONTRIBUTING.md`.
